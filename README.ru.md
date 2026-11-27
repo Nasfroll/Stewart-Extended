@@ -1,6 +1,6 @@
 # Stewart Extended
 
-**v0.7.3 — Vehicle Integration** · Экспериментальная версия
+**v0.7.3** · Экспериментальная версия
 
 [English](README.md) · [Godot](docs/GODOT.md) · [История версий](CHANGELOG.md) · [Публикация на GitHub](docs/PUBLISH.md) · [Проверки](docs/VALIDATION.md)
 
