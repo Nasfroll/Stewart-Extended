@@ -1,6 +1,6 @@
 # Stewart Extended
 
-**v0.7.3 — Vehicle Integration** · Experimental / work in progress
+**v0.7.3** · Experimental / work in progress
 
 [Русская документация](README.ru.md) · [Godot integration](docs/GODOT.md) · [Changelog](CHANGELOG.md) · [Validation](docs/VALIDATION.md) · [Publishing your fork](docs/PUBLISH.md)
 
