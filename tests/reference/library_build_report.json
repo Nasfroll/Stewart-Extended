@@ -1,0 +1,27 @@
+{
+  "models": 115,
+  "original_clips": 4952,
+  "adapted_clips": 51,
+  "walk_profiles": 44,
+  "native_walk_profiles": 32,
+  "no_props": 4,
+  "notes": [
+    "Brian_Rig_Geo: 147 original + 3 adapted",
+    "CarterPewterschmidt_Rig_Geo: 4 original + 3 adapted",
+    "Chris_Rig_Geo: 119 original + 3 adapted",
+    "Cleveland_Rig_Geo: 98 original + 3 adapted",
+    "Consuela_Rig_Geo: 7 original + 3 adapted",
+    "Consuela_Rig_Geo_no_props: 7 original + 3 adapted",
+    "HerbertAmish_Rig_Geo: 8 original + 3 adapted",
+    "Herbert_Rig_Geo: 8 original + 3 adapted",
+    "Lois_Rig_Geo: 133 original + 3 adapted",
+    "Meg_Rig_Geo: 106 original + 3 adapted",
+    "MortGoldmanNPC_Rig_Geo: 2 original + 3 adapted",
+    "MortGoldmanNPC_Rig_Geo_no_props: 2 original + 3 adapted",
+    "MortGoldmanPirate_Rig_Geo: 7 original + 3 adapted",
+    "MortGoldman_Rig_Geo: 7 original + 3 adapted",
+    "Peter_Rig_Geo: 119 original + 3 adapted",
+    "Quagmire_Rig_Geo: 112 original + 3 adapted",
+    "Stewie_Rig_Geo: 127 original + 3 adapted"
+  ]
+}

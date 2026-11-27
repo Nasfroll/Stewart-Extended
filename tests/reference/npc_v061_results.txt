@@ -1,0 +1,24 @@
+Joe_NPC_Rig_Geo	29	6	10		
+Enforcer_Rig_Geo	25	5	64		
+Agent_Rig_Geo	25	24	124		
+CrippleChargerGuard_Rig_Geo	29	1	15		cripplecharger
+DeathBoxerRobe_Rig_Geo	60	4	63		death
+DeathSwat_Rig_Geo	60	4	63		death
+Quagmire_Rig_Geo	65	5	112	QUAGMIRE_Idle	
+AmishCrossbowGrow_Rig_Geo	26	1	70		amishcrossbow
+HerbertAmish_Rig_Geo	60	1	8	HERBERT_idle	herbert
+Herbert_Rig_Geo	60	3	8	HERBERT_idle	
+MortGoldmanNPC_Rig_Geo	57	2	2	MORTGOLDMANNPC_TalkingOnPhone	
+AgentAK_Rig_Geo	25	24	124		agent
+EnforcerShotgun_Rig_Geo	25	5	64		enforcer
+EvilMonkey_Rig_Geo	59	3	10	EVILMONKEY_Idle	
+CarterPewterschmidt_Rig_Geo	47	1	4	CARTERPEWTERSCHMIDT_Carter_Airport_Idle	
+MortGoldman_Rig_Geo	57	2	7	MORTGOLDMAN_Idle	
+Consuela_Rig_Geo	46	4	7	CONSUELA_IdleVacuum	
+FratBoy02_Rig_Geo	25	15	104		fratboy01
+CrippleAutoChair02_Rig_Geo	29	4	41		crippleautochair
+QuagmireNPC_Rig_Geo	72	4	0		
+SororityGirlCine0101_Rig_Geo	27	5	61		sororitygirl01
+MortGoldmanPirate_Rig_Geo	57	2	7	MORTGOLDMAN_Idle	mortgoldman
+QueenChicken_Rig_Geo	60	4	14		
+PeterNest_Rig_Geo	64	4	0		

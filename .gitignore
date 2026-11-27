@@ -34,3 +34,44 @@ Thumbs.db
 *.log
 import_log.txt
 export_log.txt
+
+# Versioned and alternative build directories
+/build_*/
+/build-*/
+/cmake-build-*/
+/dist/
+/.venv/
+**/__pycache__/
+*.py[cod]
+*.spec
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+
+# Godot cache and local export presets
+.godot/
+.import/
+*.import
+export_presets.cfg
+
+# User-supplied game data and generated assets (not source code)
+*.ho
+*.glb
+*.gltf
+/FGUY/
+/game_data/
+/exports/
+/export/
+/godot_npc/game_template/models/
+/godot_npc/game_template/character_library.json
+/godot_npc/game_template/library_build_report.json
+/godot_vehicle/vehicle/
+/godot_vehicle/vehicle_manifest.json
+/godot_vehicle/driving_template/models/
+/godot_vehicle/driving_template/vehicle/
+/godot_vehicle/driving_template/character_library.json
+/godot_vehicle/driving_template/dialogues/
+/godot_vehicle/driving_template/library_build_report.json
+*.zip
+*.7z
+.env

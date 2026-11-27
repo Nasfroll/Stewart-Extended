@@ -1,0 +1,8 @@
+Parsed 1049 textured 1047 unsupported 283
+Brian_Rig_Geo 9/9
+Chris_Rig_Geo 16/16
+Lois_Rig_Geo 16/16
+Meg_Rig_Geo 38/38
+PeterDaisyDuke_Rig_Geo 18/18
+Peter_Rig_Geo 21/21
+Stewie_Rig_Geo 30/30

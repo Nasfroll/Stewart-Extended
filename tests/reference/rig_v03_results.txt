@@ -1,0 +1,7 @@
+Clips: 1282 valid: 1282
+Peter_Rig_Geo bones=58 meshes=7 skipped=0 Rigged GLB exported (no animation tracks); skipped parts: 0
+Lois_Rig_Geo bones=49 meshes=8 skipped=0 Rigged GLB exported (no animation tracks); skipped parts: 0
+Meg_Rig_Geo bones=60 meshes=19 skipped=0 Rigged GLB exported (no animation tracks); skipped parts: 0
+Chris_Rig_Geo bones=46 meshes=8 skipped=0 Rigged GLB exported (no animation tracks); skipped parts: 0
+Brian_Rig_Geo bones=70 meshes=3 skipped=0 Rigged GLB exported (no animation tracks); skipped parts: 0
+Stewie_Rig_Geo bones=47 meshes=10 skipped=0 Rigged GLB exported (no animation tracks); skipped parts: 0

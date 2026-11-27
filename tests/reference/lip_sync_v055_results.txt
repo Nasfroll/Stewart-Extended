@@ -1,0 +1,8 @@
+synthetic.wav: 6 cues, 5 distinct shapes, silence OK
+pcm_u8.wav: 6 cues, 5 distinct shapes, silence OK
+pcm_s24le.wav: 6 cues, 5 distinct shapes, silence OK
+pcm_s32le.wav: 6 cues, 5 distinct shapes, silence OK
+pcm_f32le.wav: 6 cues, 5 distinct shapes, silence OK
+TSV: mapping, seek, invalid rows, duration mismatch OK
+Russian synthetic speech: 6.45533 s, 41 cues, 6 shapes, start/end silence OK
+Silent WAV: closed throughout

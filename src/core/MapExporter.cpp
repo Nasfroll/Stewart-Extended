@@ -13,6 +13,8 @@
 #include <sstream>
 #include <algorithm>
 #include <filesystem>
+#include <iomanip>
+#include <locale>
 
 namespace MapExporter {
 
@@ -22,10 +24,10 @@ using namespace GeometryCommon;
 static void ExportMeshesToGLB(
     const std::vector<MeshData>& meshes,
     const std::string& outputDir,
-    const std::string& groupName)
+    const std::string& groupName, bool embedTextures)
 {
     std::string safe = groupName;
-    for (char& c : safe) if (c=='/'||c=='\\'||c==':'||c==' ') c='_';
+    if(!embedTextures)for (char& c : safe) if (c=='/'||c=='\\'||c==':'||c==' ') c='_';
 
     std::vector<uint8_t> bin;
     struct BufView  { uint32_t offset, len; int target; };
@@ -56,6 +58,7 @@ static void ExportMeshesToGLB(
         uint64_t texID; 
         float r, g, b; 
         std::string pngUri;
+        int imageView=-1; bool alpha=false;
         int texIndex = -1;
     };
     std::vector<GltfMat> materials;
@@ -84,7 +87,19 @@ static void ExportMeshesToGLB(
                 std::string texName = ToHexID(m.textureAssetID);
                 newMat.pngUri = texName + ".png";
                 std::string dp = outputDir + "/" + newMat.pngUri;
-                if (!fs::exists(dp)) DdsToPngFile(m.ddsTexture, dp);
+                if(embedTextures){
+                    static thread_local std::map<uint64_t,std::pair<std::vector<uint8_t>,bool>> cache;
+                    static thread_local size_t cachedBytes=0;
+                    auto it=cache.find(m.textureAssetID);
+                    if(it==cache.end()){
+                        auto png=DdsToPng(m.ddsTexture);bool alpha=false;
+                        if(!png.empty()){auto rgba=DdsToRawRgba(m.ddsTexture);for(size_t k=3;k<rgba.pixels.size();k+=4)if(rgba.pixels[k]<250){alpha=true;break;}}
+                        if(cachedBytes+png.size()>64*1024*1024){cache.clear();cachedBytes=0;}
+                        cachedBytes+=png.size();it=cache.emplace(m.textureAssetID,std::make_pair(std::move(png),alpha)).first;
+                    }
+                    if(!it->second.first.empty()){newMat.imageView=(int)addBV(it->second.first.data(),it->second.first.size(),0);newMat.alpha=it->second.second;}
+                    else newMat.pngUri.clear();
+                }else if (!fs::exists(dp)) DdsToPngFile(m.ddsTexture, dp);
             }
             materials.push_back(newMat);
         }
@@ -92,13 +107,15 @@ static void ExportMeshesToGLB(
 
         MGltf g;
         if (!m.vertices.empty()) {
-            float mn[3] = { m.vertices[0].x, m.vertices[0].y, m.vertices[0].z };
+            auto vertices=m.vertices;
+            if(!m.nodeGroup.empty())for(auto& v:vertices){v.x-=m.nodePivot.x;v.y-=m.nodePivot.y;v.z-=m.nodePivot.z;}
+            float mn[3] = { vertices[0].x, vertices[0].y, vertices[0].z };
             float mx[3] = { mn[0], mn[1], mn[2] };
-            for (auto& v : m.vertices) {
+            for (auto& v : vertices) {
                 mn[0] = std::min(mn[0], v.x); mn[1] = std::min(mn[1], v.y); mn[2] = std::min(mn[2], v.z);
                 mx[0] = std::max(mx[0], v.x); mx[1] = std::max(mx[1], v.y); mx[2] = std::max(mx[2], v.z);
             }
-            g.pos = addAcc(addBV(m.vertices.data(), m.vertices.size() * 12, 34962), (uint32_t)m.vertices.size(), 5126, "VEC3", mn, mx);
+            g.pos = addAcc(addBV(vertices.data(), vertices.size() * 12, 34962), (uint32_t)m.vertices.size(), 5126, "VEC3", mn, mx);
         }
         if (!m.faces.empty())
             g.idx = addAcc(addBV(m.faces.data(),m.faces.size()*6,34963),(uint32_t)(m.faces.size()*3),5123,"SCALAR");
@@ -111,7 +128,7 @@ static void ExportMeshesToGLB(
 
     struct GltfTex { int sourceIndex; };
     std::vector<GltfTex> gltfTextures;
-    struct GltfImg { std::string uri; };
+    struct GltfImg { std::string uri; int view; };
     std::vector<GltfImg> gltfImages;
 
     for (auto& mat : materials) {
@@ -122,24 +139,31 @@ static void ExportMeshesToGLB(
             }
             if (imgIdx == -1) {
                 imgIdx = (int)gltfImages.size();
-                gltfImages.push_back({mat.pngUri});
+                gltfImages.push_back({mat.pngUri,mat.imageView});
             }
             mat.texIndex = (int)gltfTextures.size();
             gltfTextures.push_back({imgIdx});
         }
     }
 
-    std::ostringstream js;
+    std::ostringstream js;js.imbue(std::locale::classic());js<<std::setprecision(9);
+    std::map<std::string,std::vector<size_t>> hierarchy;
+    for(size_t i=0;i<meshes.size();++i)if(!meshes[i].nodeGroup.empty())hierarchy[meshes[i].nodeGroup].push_back(i);
     js << "{\"asset\":{\"version\":\"2.0\",\"generator\":\"Stewart\"},\"scene\":0,";
     js << "\"scenes\":[{\"nodes\":[";
-    for (size_t i=0;i<meshes.size();i++){if(i)js<<",";js<<i;}
+    bool firstRoot=true;for(size_t i=0;i<meshes.size();++i)if(meshes[i].nodeGroup.empty()){if(!firstRoot)js<<",";js<<i;firstRoot=false;}
+    if(!hierarchy.empty()){if(!firstRoot)js<<",";js<<meshes.size()+hierarchy.size();}
     js << "]}],\"nodes\":[";
-    for (size_t i=0;i<meshes.size();i++){
-        if(i)js<<",";
-        std::string n=meshes[i].name;
-        std::replace(n.begin(),n.end(),'"','_');
+    for(size_t i=0;i<meshes.size();i++){
+        if(i)js<<",";std::string n=meshes[i].name;
+        for(auto& c:n)if(c=='"'||c=='\\'||static_cast<unsigned char>(c)<32)c='_';
         js<<"{\"mesh\":"<<i<<",\"name\":\""<<n<<"\"}";
     }
+    size_t groupIndex=meshes.size();
+    for(auto& [name,children]:hierarchy){auto p=meshes[children[0]].nodePivot;
+        js<<",{\"name\":\""<<name<<"\",\"translation\":["<<p.x<<","<<p.y<<","<<p.z<<"],\"children\":[";
+        for(size_t k=0;k<children.size();++k){if(k)js<<",";js<<children[k];}js<<"]}";}
+    if(!hierarchy.empty()){js<<",{\"name\":\"Vehicle\",\"children\":[";for(size_t i=0;i<hierarchy.size();i++){if(i)js<<",";js<<groupIndex+i;}js<<"]}";}
     js << "],\"meshes\":[";
     for (size_t mi=0; mi<meshes.size(); mi++){
         if(mi)js<<",";
@@ -158,11 +182,14 @@ static void ExportMeshesToGLB(
     for (size_t i=0; i<materials.size(); i++) {
         if(i)js<<",";
         auto& mat = materials[i];
-        js<<"{\"name\":\"mat_"<<i<<"\",\"pbrMetallicRoughness\":{";
+        js<<"{\"name\":\"mat_"<<i<<"\",";
+        if(embedTextures){js<<"\"doubleSided\":true,";if(mat.alpha)js<<"\"alphaMode\":\"MASK\",\"alphaCutoff\":0.4,";}
+        js<<"\"pbrMetallicRoughness\":{";
         js<<"\"baseColorFactor\":["<<mat.r<<","<<mat.g<<","<<mat.b<<",1.0],";
         if (mat.texIndex >= 0) js<<"\"baseColorTexture\":{\"index\":"<<mat.texIndex<<"},";
         js<<"\"metallicFactor\":0.0,\"roughnessFactor\":1.0}}";
     }
+    if(!embedTextures || !gltfTextures.empty()){
     js << "],\"textures\":[";
     for (size_t i=0; i<gltfTextures.size(); i++) {
         if(i)js<<",";
@@ -171,12 +198,14 @@ static void ExportMeshesToGLB(
     js << "],\"images\":[";
     for (size_t i=0; i<gltfImages.size(); i++) {
         if(i)js<<",";
-        js<<"{\"uri\":\""<<gltfImages[i].uri<<"\"}";
+        if(embedTextures)js<<"{\"bufferView\":"<<gltfImages[i].view<<",\"mimeType\":\"image/png\"}";
+        else js<<"{\"uri\":\""<<gltfImages[i].uri<<"\"}";
+    }
     }
     js<<"],\"bufferViews\":[";
     for(size_t i=0;i<bviews.size();i++){
         if(i)js<<",";
-        js<<"{\"buffer\":0,\"byteOffset\":"<<bviews[i].offset<<",\"byteLength\":"<<bviews[i].len<<",\"target\":"<<bviews[i].target<<"}";
+        js<<"{\"buffer\":0,\"byteOffset\":"<<bviews[i].offset<<",\"byteLength\":"<<bviews[i].len; if(bviews[i].target)js<<",\"target\":"<<bviews[i].target;js<<"}";
     }
     js<<"],\"accessors\":[";
     for(size_t i=0;i<accs.size();i++){
@@ -198,19 +227,21 @@ static void ExportMeshesToGLB(
     uint32_t jLen=(uint32_t)jsonStr.size(), bLen=(uint32_t)bin.size();
     uint32_t total=12+8+jLen+(bLen?8+bLen:0);
 
-    std::ofstream glb(outputDir+"/"+safe+".glb",std::ios::binary);
+    std::ofstream glb(fs::path(outputDir)/(safe+".glb"),std::ios::binary);
+    if(!glb)throw std::runtime_error("Cannot create GLB");
     uint32_t magic=0x46546C67,ver=2;
     glb.write((char*)&magic,4); glb.write((char*)&ver,4); glb.write((char*)&total,4);
     uint32_t jt=0x4E4F534A;
     glb.write((char*)&jLen,4); glb.write((char*)&jt,4); glb.write(jsonStr.data(),jLen);
     if(bLen){ uint32_t bt=0x004E4942;
         glb.write((char*)&bLen,4); glb.write((char*)&bt,4); glb.write((char*)bin.data(),bLen); }
+    if(!glb)throw std::runtime_error("Failed writing GLB");
 }
 
 bool WriteGroupGLB(
     const std::string& outputPath,
     const std::map<std::string, std::vector<MeshData>>& groups,
-    std::string& statusOut)
+    std::string& statusOut, bool embedTextures)
 {
     std::vector<MeshData> allMeshes;
     for (auto const& [name, meshes] : groups) {
@@ -219,9 +250,11 @@ bool WriteGroupGLB(
     if (allMeshes.empty()) { statusOut = "No meshes to export."; return false; }
 
     std::string outDir = fs::path(outputPath).parent_path().string();
+    if(outDir.empty())outDir=".";
+    fs::create_directories(outDir);
     std::string fileName = fs::path(outputPath).stem().string();
     try {
-        ExportMeshesToGLB(allMeshes, outDir, fileName); 
+        ExportMeshesToGLB(allMeshes, outDir, fileName, embedTextures); 
         statusOut = "Successfully exported GLB.";
         return true;
     } catch (std::exception& e) {

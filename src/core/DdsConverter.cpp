@@ -35,7 +35,7 @@ struct DDS_HEADER {
     uint32_t dwReserved2;
 };
 
-static void DecompressDXT1Block(uint32_t x, uint32_t y, uint32_t width, const uint8_t* blockStorage, uint32_t* image) {
+static void DecompressDXT1Block(uint32_t x, uint32_t y, uint32_t width, uint32_t height, const uint8_t* blockStorage, uint32_t* image) {
     uint16_t color0 = *(uint16_t*)(blockStorage);
     uint16_t color1 = *(uint16_t*)(blockStorage + 2);
 
@@ -76,13 +76,13 @@ static void DecompressDXT1Block(uint32_t x, uint32_t y, uint32_t width, const ui
                     case 3: finalR = 0; finalG = 0; finalB = 0; finalA = 0; break;
                 }
             }
-            if (x + i < width)
+            if (x + i < width && y + j < height)
                 image[(y + j) * width + (x + i)] = (finalA << 24) | (finalB << 16) | (finalG << 8) | finalR;
         }
     }
 }
 
-static void DecompressDXT5Block(uint32_t x, uint32_t y, uint32_t width, const uint8_t* blockStorage, uint32_t* image) {
+static void DecompressDXT5Block(uint32_t x, uint32_t y, uint32_t width, uint32_t height, const uint8_t* blockStorage, uint32_t* image) {
     uint8_t alpha0 = blockStorage[0];
     uint8_t alpha1 = blockStorage[1];
     uint8_t alphas[8];
@@ -133,7 +133,7 @@ static void DecompressDXT5Block(uint32_t x, uint32_t y, uint32_t width, const ui
                 case 2: finalR = (2 * r0 + r1) / 3; finalG = (2 * g0 + g1) / 3; finalB = (2 * b0 + b1) / 3; break;
                 case 3: finalR = (r0 + 2 * r1) / 3; finalG = (g0 + 2 * g1) / 3; finalB = (b0 + 2 * b1) / 3; break;
             }
-            if (x + i < width)
+            if (x + i < width && y + j < height)
                 image[(y + j) * width + (x + i)] = (finalA << 24) | (finalB << 16) | (finalG << 8) | finalR;
         }
     }
@@ -147,6 +147,13 @@ RawImage DdsToRawRgba(const std::vector<uint8_t>& ddsData) {
     uint32_t height = header->dwHeight;
     uint32_t fourCC = header->ddspf.dwFourCC;
 
+    if (!width || !height || width > 16384 || height > 16384) return {};
+    uint64_t needed = 0;
+    if (fourCC == 0x31545844 || fourCC == 0x35545844)
+        needed = uint64_t((width+3)/4) * ((height+3)/4) * (fourCC == 0x31545844 ? 8 : 16);
+    else if (header->ddspf.dwRGBBitCount == 32) needed = uint64_t(width)*height*4;
+    else return {};
+    if (needed > ddsData.size()-128) return {};
     RawImage out;
     out.width = width;
     out.height = height;
@@ -157,14 +164,14 @@ RawImage DdsToRawRgba(const std::vector<uint8_t>& ddsData) {
     if (fourCC == 0x31545844) { // DXT1
         for (uint32_t y = 0; y < height; y += 4) {
             for (uint32_t x = 0; x < width; x += 4) {
-                DecompressDXT1Block(x, y, width, src, rgba);
+                DecompressDXT1Block(x, y, width, height, src, rgba);
                 src += 8;
             }
         }
     } else if (fourCC == 0x35545844) { // DXT5
         for (uint32_t y = 0; y < height; y += 4) {
             for (uint32_t x = 0; x < width; x += 4) {
-                DecompressDXT5Block(x, y, width, src, rgba);
+                DecompressDXT5Block(x, y, width, height, src, rgba);
                 src += 16;
             }
         }

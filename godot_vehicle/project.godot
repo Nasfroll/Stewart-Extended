@@ -1,0 +1,11 @@
+; Stewart Extended vehicle preview, Godot 4
+config_version=5
+[application]
+config/name="Stewart Vehicles v0.7.2"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

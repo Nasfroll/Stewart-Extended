@@ -1,0 +1,12 @@
+Peter_Rig_Geo eye pose=1 lid parts=0
+PeterLJP_Rig_Geo eye pose=1 lid parts=0
+PeterStache_Rig_Geo eye pose=1 lid parts=0
+PeterSwat_Rig_Geo eye pose=1 lid parts=0
+PeterTuxGold_Rig_Geo eye pose=1 lid parts=0
+PeterDaisyDuke_Rig_Geo eye pose=1 lid parts=0
+Lois_Rig_Geo eye pose=0 lid parts=2
+Meg_Rig_Geo eye pose=0 lid parts=2
+Chris_Rig_Geo eye pose=0 lid parts=2
+Stewie_Rig_Geo eye pose=0 lid parts=2
+StewieTux_Rig_Geo eye pose=0 lid parts=2
+Brian_Rig_Geo eye pose=0 lid parts=0

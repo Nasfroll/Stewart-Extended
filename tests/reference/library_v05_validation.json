@@ -1,0 +1,50 @@
+[
+  {
+    "model": "Brian_Rig_Geo_animations.glb",
+    "clips": 147,
+    "bones": 70,
+    "tracks": 30870,
+    "mouth_parts": 0,
+    "size": 20839672
+  },
+  {
+    "model": "Chris_Rig_Geo_animations.glb",
+    "clips": 119,
+    "bones": 46,
+    "tracks": 16422,
+    "mouth_parts": 2,
+    "size": 10122664
+  },
+  {
+    "model": "Lois_Rig_Geo_animations.glb",
+    "clips": 133,
+    "bones": 49,
+    "tracks": 19551,
+    "mouth_parts": 2,
+    "size": 13646304
+  },
+  {
+    "model": "Meg_Rig_Geo_animations.glb",
+    "clips": 106,
+    "bones": 60,
+    "tracks": 19080,
+    "mouth_parts": 2,
+    "size": 12314132
+  },
+  {
+    "model": "Peter_Rig_Geo_animations.glb",
+    "clips": 119,
+    "bones": 58,
+    "tracks": 20706,
+    "mouth_parts": 2,
+    "size": 13234160
+  },
+  {
+    "model": "Stewie_Rig_Geo_animations.glb",
+    "clips": 127,
+    "bones": 47,
+    "tracks": 17907,
+    "mouth_parts": 2,
+    "size": 10052752
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "file": "AgentAK_Rig_Geo.glb",
+    "bones": 25,
+    "parts": 24,
+    "clips": 124,
+    "neutral_face_source": "",
+    "animation_alias": "agent",
+    "no_props": false
+  },
+  {
+    "file": "Agent_Rig_Geo.glb",
+    "bones": 25,
+    "parts": 24,
+    "clips": 124,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "AmishCrossbowGrow_Rig_Geo.glb",
+    "bones": 26,
+    "parts": 1,
+    "clips": 70,
+    "neutral_face_source": "",
+    "animation_alias": "amishcrossbow",
+    "no_props": false
+  },
+  {
+    "file": "CarterPewterschmidt_Rig_Geo.glb",
+    "bones": 47,
+    "parts": 1,
+    "clips": 4,
+    "neutral_face_source": "CARTERPEWTERSCHMIDT_Carter_Airport_Idle",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "Consuela_Rig_Geo.glb",
+    "bones": 46,
+    "parts": 4,
+    "clips": 7,
+    "neutral_face_source": "CONSUELA_IdleVacuum",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "Consuela_Rig_Geo_no_props.glb",
+    "bones": 46,
+    "parts": 3,
+    "clips": 7,
+    "neutral_face_source": "CONSUELA_IdleVacuum",
+    "animation_alias": "",
+    "no_props": true
+  },
+  {
+    "file": "CrippleAutoChair02_Rig_Geo.glb",
+    "bones": 29,
+    "parts": 4,
+    "clips": 41,
+    "neutral_face_source": "",
+    "animation_alias": "crippleautochair",
+    "no_props": false
+  },
+  {
+    "file": "CrippleChargerGuard_Rig_Geo.glb",
+    "bones": 29,
+    "parts": 1,
+    "clips": 15,
+    "neutral_face_source": "",
+    "animation_alias": "cripplecharger",
+    "no_props": false
+  },
+  {
+    "file": "DeathBoxerRobe_Rig_Geo.glb",
+    "bones": 60,
+    "parts": 4,
+    "clips": 63,
+    "neutral_face_source": "",
+    "animation_alias": "death",
+    "no_props": false
+  },
+  {
+    "file": "DeathSwat_Rig_Geo.glb",
+    "bones": 60,
+    "parts": 4,
+    "clips": 63,
+    "neutral_face_source": "",
+    "animation_alias": "death",
+    "no_props": false
+  },
+  {
+    "file": "EnforcerShotgun_Rig_Geo.glb",
+    "bones": 25,
+    "parts": 5,
+    "clips": 64,
+    "neutral_face_source": "",
+    "animation_alias": "enforcer",
+    "no_props": false
+  },
+  {
+    "file": "Enforcer_Rig_Geo.glb",
+    "bones": 25,
+    "parts": 5,
+    "clips": 64,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "EvilMonkey_Rig_Geo.glb",
+    "bones": 59,
+    "parts": 3,
+    "clips": 10,
+    "neutral_face_source": "EVILMONKEY_Idle",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "FratBoy02_Rig_Geo.glb",
+    "bones": 25,
+    "parts": 15,
+    "clips": 104,
+    "neutral_face_source": "",
+    "animation_alias": "fratboy01",
+    "no_props": false
+  },
+  {
+    "file": "HerbertAmish_Rig_Geo.glb",
+    "bones": 60,
+    "parts": 1,
+    "clips": 8,
+    "neutral_face_source": "HERBERT_idle",
+    "animation_alias": "herbert",
+    "no_props": false
+  },
+  {
+    "file": "Herbert_Rig_Geo.glb",
+    "bones": 60,
+    "parts": 3,
+    "clips": 8,
+    "neutral_face_source": "HERBERT_idle",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "Joe_NPC_Rig_Geo.glb",
+    "bones": 29,
+    "parts": 6,
+    "clips": 10,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "Joe_NPC_Rig_Geo_no_props.glb",
+    "bones": 29,
+    "parts": 5,
+    "clips": 10,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": true
+  },
+  {
+    "file": "MortGoldmanNPC_Rig_Geo.glb",
+    "bones": 57,
+    "parts": 2,
+    "clips": 2,
+    "neutral_face_source": "MORTGOLDMANNPC_TalkingOnPhone",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "MortGoldmanNPC_Rig_Geo_no_props.glb",
+    "bones": 57,
+    "parts": 1,
+    "clips": 2,
+    "neutral_face_source": "MORTGOLDMANNPC_TalkingOnPhone",
+    "animation_alias": "",
+    "no_props": true
+  },
+  {
+    "file": "MortGoldmanPirate_Rig_Geo.glb",
+    "bones": 57,
+    "parts": 2,
+    "clips": 7,
+    "neutral_face_source": "MORTGOLDMAN_Idle",
+    "animation_alias": "mortgoldman",
+    "no_props": false
+  },
+  {
+    "file": "MortGoldman_Rig_Geo.glb",
+    "bones": 57,
+    "parts": 2,
+    "clips": 7,
+    "neutral_face_source": "MORTGOLDMAN_Idle",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "PeterNest_Rig_Geo.glb",
+    "bones": 64,
+    "parts": 4,
+    "clips": 0,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "QuagmireNPC_Rig_Geo.glb",
+    "bones": 72,
+    "parts": 4,
+    "clips": 0,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "QuagmireNPC_Rig_Geo_no_props.glb",
+    "bones": 72,
+    "parts": 3,
+    "clips": 0,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": true
+  },
+  {
+    "file": "Quagmire_Rig_Geo.glb",
+    "bones": 65,
+    "parts": 5,
+    "clips": 112,
+    "neutral_face_source": "QUAGMIRE_Idle",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "QueenChicken_Rig_Geo.glb",
+    "bones": 60,
+    "parts": 4,
+    "clips": 14,
+    "neutral_face_source": "",
+    "animation_alias": "",
+    "no_props": false
+  },
+  {
+    "file": "SororityGirlCine0101_Rig_Geo.glb",
+    "bones": 27,
+    "parts": 5,
+    "clips": 61,
+    "neutral_face_source": "",
+    "animation_alias": "sororitygirl01",
+    "no_props": false
+  }
+]

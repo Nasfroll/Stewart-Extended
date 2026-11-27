@@ -1,0 +1,6 @@
+Peter_Rig_Geo mouth parts: 2
+Lois_Rig_Geo mouth parts: 2
+Meg_Rig_Geo mouth parts: 2
+Chris_Rig_Geo mouth parts: 2
+Stewie_Rig_Geo mouth parts: 2
+StewieTux_Rig_Geo mouth parts: 2

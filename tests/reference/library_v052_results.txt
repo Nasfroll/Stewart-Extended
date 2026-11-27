@@ -1,0 +1,6 @@
+Peter_Rig_Geo GLB exported; clips: 119; skipped parts: 0
+Lois_Rig_Geo GLB exported; clips: 133; skipped parts: 0
+Meg_Rig_Geo GLB exported; clips: 106; skipped parts: 0
+Chris_Rig_Geo GLB exported; clips: 119; skipped parts: 0
+Brian_Rig_Geo GLB exported; clips: 147; skipped parts: 0
+Stewie_Rig_Geo GLB exported; clips: 127; skipped parts: 0

@@ -1,0 +1,4 @@
+#include "ComboAnimation.hpp"
+#include <iostream>
+#include <filesystem>
+int main(int argc,char**argv){if(argc<3)return 1;CharacterRig::Archives a;for(int i=2;i<argc;++i)a.push_back(std::make_shared<HoLib::Archive>(argv[i]));auto clips=CharacterRig::Catalog(a);int fail=0;for(auto model:{"Peter_Rig_Geo","Lois_Rig_Geo","Meg_Rig_Geo","Chris_Rig_Geo","Brian_Rig_Geo","Stewie_Rig_Geo"}){auto rig=CharacterRig::Load(a,*a.front(),model,true);rig.runtimeFaceUV=true;std::vector<CharacterRig::Clip> selected;for(auto& c:clips)if(CharacterRig::Compatible(rig,c))selected.push_back(c);std::string status;auto path=(std::filesystem::path(argv[1])/(std::string(model)+"_animations.glb")).string();bool ok=CharacterRig::ExportClipSet(rig,selected,path,status,false);std::cout<<model<<" "<<status<<std::endl;if(!ok)++fail;}return fail?1:0;}

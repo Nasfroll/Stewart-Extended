@@ -105,29 +105,20 @@ std::vector<Vec3> ParseNormals(const std::vector<uint8_t>& buf) {
     return ns;
 }
 
-const HoLib::AssetEntry* FindRawBlobByID(const std::vector<std::shared_ptr<HoLib::Archive>>& archives, uint64_t targetID, const HoLib::Archive** outArchive) {
-    for (const auto& arch : archives)
-        for (const auto& asset : arch->Assets)
-            if ((asset.AssetType == (uint32_t)HoLib::AssetType::RawBlob || 
-                 asset.AssetType == (uint32_t)HoLib::AssetType::GEN_RawBlob)
-                && asset.AssetID == targetID)
-            {
-                if (outArchive) *outArchive = arch.get();
-                return &asset;
-            }
-    return nullptr;
+namespace {
+struct IndexedArchive { std::shared_ptr<HoLib::Archive> hold; std::map<std::pair<uint32_t,uint64_t>,const HoLib::AssetEntry*> entries; };
+static thread_local std::vector<IndexedArchive> index;
+static void ensureIndex(const std::vector<std::shared_ptr<HoLib::Archive>>& archives) {
+ if(index.size()==archives.size() && std::equal(index.begin(),index.end(),archives.begin(),[](const auto& x,const auto& y){return x.hold==y;}))return;
+ index.clear(); for(auto& a:archives){ IndexedArchive x; x.hold=a;for(auto& e:a->Assets)x.entries.emplace(std::make_pair(e.AssetType,e.AssetID),&e);index.push_back(std::move(x));}
 }
-
-const HoLib::AssetEntry* FindAssetByIDAndType(const std::vector<std::shared_ptr<HoLib::Archive>>& archives, uint64_t targetID, uint32_t targetType, const HoLib::Archive** outArchive) {
-    for (const auto& arch : archives)
-        for (const auto& asset : arch->Assets)
-            if (asset.AssetID == targetID && asset.AssetType == targetType) {
-                if (outArchive) *outArchive = arch.get();
-                return &asset;
-            }
-    return nullptr;
 }
-
+const HoLib::AssetEntry* FindAssetByIDAndType(const std::vector<std::shared_ptr<HoLib::Archive>>& archives,uint64_t id,uint32_t type,const HoLib::Archive** out) {
+ ensureIndex(archives);for(auto& a:index){auto it=a.entries.find({type,id});if(it!=a.entries.end()){if(out)*out=a.hold.get();return it->second;}}return nullptr;
+}
+const HoLib::AssetEntry* FindRawBlobByID(const std::vector<std::shared_ptr<HoLib::Archive>>& archives,uint64_t id,const HoLib::Archive** out) {
+ ensureIndex(archives);for(auto& a:index){for(auto t:{HoLib::AssetType::RawBlob,HoLib::AssetType::GEN_RawBlob}){auto it=a.entries.find({(uint32_t)t,id});if(it!=a.entries.end()){if(out)*out=a.hold.get();return it->second;}}}return nullptr;
+}
 bool ResolveDDSTexture(
     const std::vector<std::shared_ptr<HoLib::Archive>>& archives,
     const std::vector<uint8_t>& sgData,

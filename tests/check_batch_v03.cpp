@@ -1,0 +1,4 @@
+#include "CharacterRig.hpp"
+#include <iostream>
+#include <set>
+int main(int argc,char** argv){CharacterRig::Archives a;for(int i=1;i<argc;++i)a.push_back(std::make_shared<HoLib::Archive>(argv[i]));std::set<std::string> seen;int good=0,partial=0,failed=0,missing=0;for(auto& ar:a)for(auto& e:ar->Assets){if(e.AssetType!=(uint32_t)HoLib::AssetType::Model||e.Name.empty()||!seen.insert(e.Name).second)continue;auto r=CharacterRig::Load(a,*ar,e.Name,true);if(r.bones.empty()){++missing;continue;}if(r.meshes.empty()){++failed;std::cout<<"FAIL "<<e.Name<<" "<<r.error<<"\n";}else{++good;if(r.skipped){++partial;std::cout<<"PARTIAL "<<e.Name<<" "<<r.skipped<<"\n";}}}std::cout<<"unique model names="<<seen.size()<<" rigged with geometry="<<good<<" partial="<<partial<<" failed="<<failed<<" no supported skeleton="<<missing<<std::endl;}

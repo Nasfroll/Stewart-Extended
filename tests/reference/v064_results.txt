@@ -1,0 +1,18 @@
+Chris_Rig_Geo roles=22
+Herbert_Rig_Geo roles=22
+Lois_Rig_Geo roles=22
+Peter_Rig_Geo roles=22
+Quagmire_Rig_Geo roles=22
+Meg_Rig_Geo roles=22
+MortGoldmanNPC_Rig_Geo roles=22
+Consuela_Rig_Geo roles=21
+Cleveland_Rig_Geo roles=22
+CarterPewterschmidt_Rig_Geo roles=22
+MortGoldmanPirate_Rig_Geo roles=22
+MortGoldman_Rig_Geo roles=22
+Brian_Rig_Geo roles=22
+Stewie_Rig_Geo roles=21
+Transfers 14, layer lower body unchanged
+Speech calibration test OK (synthetic jaw angle, not original phonemes)
+
+Проверка интерфейса: g++ -fsyntax-only с временными объявлениями OpenGL; без ошибок. Это не сборка Windows EXE.

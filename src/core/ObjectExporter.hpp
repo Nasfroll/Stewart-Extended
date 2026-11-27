@@ -17,7 +17,7 @@ bool ParseStaticGeometry(
     const HoLib::Archive& arch,
     const HoLib::AssetEntry& sgAsset,
     GeometryCommon::MeshData& out,
-    std::ostream& log);
+    std::ostream& log, bool propMode=false);
 
 std::string GroupKeyFromName(const std::string& assetName);
 std::string ObjectNameFromName(const std::string& assetName);

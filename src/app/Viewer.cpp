@@ -13,6 +13,9 @@
 #include "DdsConverter.hpp"
 #include "imgui.h"
 #include <iostream>
+#include <limits>
+#include <cmath>
+#include <cstddef>
 
 namespace Viewer {
 
@@ -44,12 +47,12 @@ MapViewer::MapViewer() {
         "in vec2 vUv; in vec3 vNrm;\n"
         "out vec4 color;\n"
         "uniform sampler2D tex; uniform bool hasTex;\n"
-        "uniform vec3 tint;\n"
+        "uniform vec3 tint; uniform bool characterMaterial;\n"
         "void main() {\n"
         "  vec3 light = normalize(vec3(0.5, 1.0, 0.3));\n"
         "  float d = max(dot(normalize(vNrm), light), 0.3);\n"
-        "  if(hasTex) color = texture(tex, vUv) * vec4(tint, 1.0) * d;\n"
-        "  else color = vec4(tint * 0.7, 1.0) * d;\n"
+        "  if(hasTex) { vec4 t = texture(tex, vUv); if(characterMaterial && t.a < 0.5) discard; color = vec4(t.rgb * tint * (characterMaterial ? 0.85 + 0.15*d : d), 1.0); }\n"
+        "  else color = vec4(tint * (characterMaterial ? 0.85 : 0.7) * d, 1.0);\n"
         "}";
 
     auto compile = [](GLenum type, const char* src) {
@@ -64,14 +67,19 @@ MapViewer::MapViewer() {
     shaderProgram = glCreateProgram();
     glAttachShader(shaderProgram, vs);
     glAttachShader(shaderProgram, fs);
+    using BindAttrib = void (APIENTRY *)(uint32_t, uint32_t, const char*);
+    auto bindAttrib = reinterpret_cast<BindAttrib>(glP_Get("glBindAttribLocation"));
+    bindAttrib(shaderProgram, 0, "pos"); bindAttrib(shaderProgram, 1, "uv"); bindAttrib(shaderProgram, 2, "nrm");
     glLinkProgram(shaderProgram);
     glDeleteShader(vs);
     glDeleteShader(fs);
 }
 
-MapViewer::~MapViewer() {
+MapViewer::~MapViewer() { Release(); }
+
+void MapViewer::Release() {
     Clear();
-    if (shaderProgram) glDeleteProgram(shaderProgram);
+    if (shaderProgram) { glDeleteProgram(shaderProgram); shaderProgram = 0; }
 }
 
 void MapViewer::Clear() {
@@ -109,14 +117,16 @@ void MapViewer::LoadMeshes(const std::map<std::string, std::vector<GeometryCommo
             gm.name = m.name;
             gm.indexCount = (uint32_t)m.faces.size() * 3;
             gm.hasValidTexture = m.hasValidTexture;
+            gm.characterMaterial = m.characterMaterial;
             gm.tint = { m.tint[0], m.tint[1], m.tint[2] };
             gm.isSupported = m.isSupported;
 
             struct Vert { glm::vec3 p; glm::vec2 u; glm::vec3 n; };
             std::vector<Vert> verts(m.vertices.size());
             for (size_t i = 0; i < m.vertices.size(); i++) {
+                verts[i].u = {0,0}; verts[i].n = {0,1,0};
                 verts[i].p = { m.vertices[i].x, m.vertices[i].y, m.vertices[i].z };
-                if (i < m.uvs.size()) verts[i].u = { m.uvs[i].u, m.uvs[i].v };
+                if (i < m.uvs.size()) verts[i].u = { GeometryCommon::IsMouthAtlas(m)?GeometryCommon::MouthU(m.uvs[i].u,0):m.uvs[i].u, m.uvs[i].v };
                 if (i < m.normals.size()) verts[i].n = { m.normals[i].x, m.normals[i].y, m.normals[i].z };
             }
 
@@ -129,19 +139,31 @@ void MapViewer::LoadMeshes(const std::map<std::string, std::vector<GeometryCommo
 
             glGenBuffers(1, &gm.ebo);
             glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, gm.ebo);
-            glBufferData(GL_ELEMENT_ARRAY_BUFFER, m.faces.size() * 6, m.faces.data(), GL_STATIC_DRAW);
+            glBufferData(GL_ELEMENT_ARRAY_BUFFER, m.faces.size() * sizeof(GeometryCommon::Face), m.faces.data(), GL_STATIC_DRAW);
 
             glEnableVertexAttribArray(0); // pos
             glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, sizeof(Vert), (void*)0);
             glEnableVertexAttribArray(1); // uv
-            glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, sizeof(Vert), (void*)12);
+            glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, sizeof(Vert), (void*)offsetof(Vert, u));
             glEnableVertexAttribArray(2); // nrm
-            glVertexAttribPointer(2, 3, GL_FLOAT, GL_FALSE, sizeof(Vert), (void*)20);
+            glVertexAttribPointer(2, 3, GL_FLOAT, GL_FALSE, sizeof(Vert), (void*)offsetof(Vert, n));
 
             gm.textureId = LoadTexture(m.ddsTexture);
+            gm.hasValidTexture = gm.textureId != 0;
             gpuGroups[g.first].push_back(gm);
         }
     }
+}
+
+bool MapViewer::UpdateSkinned(const std::string& group,const std::vector<GeometryCommon::MeshData>& meshes,const std::vector<glm::mat4>& skin,int mouthFrame,int lidFrame,float gazeX,float gazeY) {
+    auto it=gpuGroups.find(group);if(it==gpuGroups.end()||it->second.size()!=meshes.size())return false;
+    struct Vert { glm::vec3 p; glm::vec2 u; glm::vec3 n; };
+    std::vector<glm::mat3> normals; for(auto& m:skin){glm::mat3 a(m);float d=glm::determinant(a);normals.push_back(std::abs(d)>1e-8f?glm::transpose(glm::inverse(a)):a);}
+    for(auto& m:meshes){if(!skin.empty()){if(m.weights.size()!=m.vertices.size()||m.joints.size()!=m.vertices.size())return false;for(size_t j=0;j<m.vertices.size();++j)for(int k=0;k<4;++k)if(m.weights[j][k]>0&&m.joints[j][k]>=skin.size())return false;}}
+    for(size_t m=0;m<meshes.size();++m){auto& src=meshes[m];bool mouth=GeometryCommon::IsMouthAtlas(src),lids=GeometryCommon::IsLidAtlas(src);std::vector<Vert> verts(src.vertices.size());for(size_t j=0;j<verts.size();++j){auto v=src.vertices[j];glm::vec3 p(v.x,v.y,v.z),n(0,1,0);if(j<src.normals.size()){auto a=src.normals[j];n={a.x,a.y,a.z};}verts[j].u={0,0};if(j<src.uvs.size()){auto uv=GeometryCommon::GazeUV(src,src.uvs[j],gazeX,gazeY);verts[j].u={mouth?GeometryCommon::MouthU(uv.u,mouthFrame):lids?GeometryCommon::MouthU(uv.u,lidFrame):uv.u,uv.v};}verts[j].p=p;verts[j].n=n;
+       if(!skin.empty()){glm::vec3 a(0),b(0);float total=0;for(int k=0;k<4;++k){float w=src.weights[j][k];if(w<=0)continue;unsigned bone=src.joints[j][k];a+=glm::vec3(skin[bone]*glm::vec4(p,1))*w;b+=normals[bone]*n*w;total+=w;}if(total>0){verts[j].p=a/total;verts[j].n=glm::length(b)>1e-8f?glm::normalize(b):n;}}}
+       glBindBuffer(GL_ARRAY_BUFFER,it->second[m].vbo);glBufferData(GL_ARRAY_BUFFER,verts.size()*sizeof(Vert),verts.data(),0x88E8);}
+    glBindBuffer(GL_ARRAY_BUFFER,0);return true;
 }
 
 void MapViewer::Render(int width, int height, const std::map<std::string, bool>& groupVisibility, const std::map<std::string, bool>& meshVisibility) {
@@ -154,6 +176,10 @@ void MapViewer::Render(int width, int height, const std::map<std::string, bool>&
     int mvpLoc = glGetUniformLocation(shaderProgram, "mvp");
     int hasTexLoc = glGetUniformLocation(shaderProgram, "hasTex");
     int tintLoc = glGetUniformLocation(shaderProgram, "tint");
+    int characterLoc = glGetUniformLocation(shaderProgram, "characterMaterial");
+    using ActiveTexture = void (APIENTRY *)(GLenum);
+    reinterpret_cast<ActiveTexture>(glP_Get("glActiveTexture"))(0x84C0); // GL_TEXTURE0
+    glUniform1i(glGetUniformLocation(shaderProgram, "tex"), 0);
 
     glEnable(GL_DEPTH_TEST);
     for (auto& gp : gpuGroups) {
@@ -185,11 +211,57 @@ void MapViewer::Render(int width, int height, const std::map<std::string, bool>&
                 glUniform1i(hasTexLoc, 0);
             }
 
+            glUniform1i(characterLoc, m.characterMaterial ? 1 : 0);
             glUniform3fv(tintLoc, 1, &m.tint[0]);
             glBindVertexArray(m.vao);
             glDrawElements(GL_TRIANGLES, m.indexCount, GL_UNSIGNED_SHORT, 0);
         }
     }
+}
+
+void MapViewer::Fit(const std::map<std::string, std::vector<GeometryCommon::MeshData>>& groups,
+                    const std::map<std::string, bool>& visibility, float aspect) {
+    glm::vec3 lo(std::numeric_limits<float>::max()), hi(-std::numeric_limits<float>::max());
+    bool found = false;
+    for (const auto& g : groups) {
+        auto it = visibility.find(g.first);
+        if (it != visibility.end() && !it->second) continue;
+        for (const auto& m : g.second) for (const auto& v : m.vertices) {
+            glm::vec3 p(v.x,v.y,v.z);
+            if (!std::isfinite(p.x)||!std::isfinite(p.y)||!std::isfinite(p.z)) continue;
+            lo=glm::min(lo,p); hi=glm::max(hi,p); found=true;
+        }
+    }
+    if (!found) return;
+    camera.target=(lo+hi)*0.5f;
+    float radius=glm::max(glm::length(hi-lo)*0.5f,0.01f);
+    float halfY=glm::radians(camera.fov*0.5f);
+    float halfX=std::atan(std::tan(halfY)*glm::max(aspect,0.1f));
+    camera.distance=radius/std::sin(glm::min(halfX,halfY))*1.15f;
+    camera.yaw=90.0f; camera.pitch=8.0f; camera.orbitMode=true;
+}
+
+void MapViewer::HandleOrbit(bool hovered, float deltaTime) {
+    if (!hovered) return;
+    auto& io=ImGui::GetIO();
+    if (!camera.orbitMode) return;
+    bool pan=ImGui::IsMouseDown(ImGuiMouseButton_Right) || (io.KeyShift && ImGui::IsMouseDown(ImGuiMouseButton_Middle));
+    bool rotate=ImGui::IsMouseDown(ImGuiMouseButton_Left) || ImGui::IsMouseDown(ImGuiMouseButton_Middle);
+    if (pan) {
+        float y=glm::radians(camera.yaw), p=glm::radians(camera.pitch);
+        glm::vec3 outward(std::cos(y)*std::cos(p),std::sin(p),std::sin(y)*std::cos(p));
+        glm::vec3 right=glm::normalize(glm::cross(-outward,glm::vec3(0,1,0)));
+        glm::vec3 up=glm::normalize(glm::cross(right,-outward));
+        camera.target += (-right*io.MouseDelta.x+up*io.MouseDelta.y)*(camera.distance*0.002f);
+    } else if (rotate) {
+        camera.yaw -= io.MouseDelta.x*0.45f;
+        camera.pitch = glm::clamp(camera.pitch+io.MouseDelta.y*0.45f,-85.0f,85.0f);
+    }
+    camera.distance=glm::clamp(camera.distance*std::exp(-io.MouseWheel*0.15f),0.15f,9000.0f);
+    if (ImGui::IsKeyDown(ImGuiKey_LeftArrow)) camera.yaw -= 90*deltaTime;
+    if (ImGui::IsKeyDown(ImGuiKey_RightArrow)) camera.yaw += 90*deltaTime;
+    if (ImGui::IsKeyDown(ImGuiKey_UpArrow)) camera.pitch=glm::min(85.0f,camera.pitch+90*deltaTime);
+    if (ImGui::IsKeyDown(ImGuiKey_DownArrow)) camera.pitch=glm::max(-85.0f,camera.pitch-90*deltaTime);
 }
 
 void MapViewer::HandleInput(float deltaTime) {
@@ -232,5 +304,4 @@ void MapViewer::HandleInput(float deltaTime) {
 }
 
 } // namespace Viewer
-   
- 
+ 

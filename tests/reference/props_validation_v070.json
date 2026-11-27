@@ -1,0 +1,35 @@
+{
+  "totals": {
+    "files": 2478,
+    "parts": 4234,
+    "textured_parts": 4159,
+    "vertices": 1198939,
+    "triangles": 875004,
+    "images": 3264,
+    "fully_textured": 2413,
+    "no_texture": 33
+  },
+  "categories": {
+    "interior": {
+      "files": 712,
+      "parts": 981,
+      "textured_parts": 975
+    },
+    "foliage": {
+      "files": 106,
+      "parts": 195,
+      "textured_parts": 195
+    },
+    "street": {
+      "files": 868,
+      "parts": 1463,
+      "textured_parts": 1448
+    },
+    "gameplay": {
+      "files": 792,
+      "parts": 1595,
+      "textured_parts": 1541
+    }
+  },
+  "errors": []
+}

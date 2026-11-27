@@ -1,0 +1,7 @@
+Peter_Rig_Geo: preset roundtrip, invalid preset rejection and bone isolation OK
+Brian_Rig_Geo: preset roundtrip, invalid preset rejection and bone isolation OK
+Lois_Rig_Geo: preset roundtrip, invalid preset rejection and bone isolation OK
+Meg_Rig_Geo: preset roundtrip, invalid preset rejection and bone isolation OK
+Chris_Rig_Geo: preset roundtrip, invalid preset rejection and bone isolation OK
+Stewie_Rig_Geo: preset roundtrip, invalid preset rejection and bone isolation OK
+6 characters passed

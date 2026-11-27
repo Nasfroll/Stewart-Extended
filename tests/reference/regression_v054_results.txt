@@ -1,0 +1,7 @@
+Brian_Rig_Geo_animations.glb binary identical; 147 clips
+Chris_Rig_Geo_animations.glb binary identical; 119 clips
+Lois_Rig_Geo_animations.glb binary identical; 133 clips
+Meg_Rig_Geo_animations.glb binary identical; 106 clips
+Peter_Rig_Geo_animations.glb binary identical; 119 clips
+Stewie_Rig_Geo_animations.glb binary identical; 127 clips
+751 clips; 124536 tracks unchanged

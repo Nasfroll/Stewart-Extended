@@ -1,0 +1,4 @@
+#include "CharacterRig.hpp"
+#include <iostream>
+#include <filesystem>
+int main(int argc,char** argv){if(argc<3)return 1;CharacterRig::Archives a;for(int i=2;i<argc;++i)a.push_back(std::make_shared<HoLib::Archive>(argv[i]));auto clips=CharacterRig::Catalog(a);size_t valid=0;for(auto& c:clips)valid+=c.valid;std::cout<<"Clips: "<<clips.size()<<" valid: "<<valid<<std::endl;int fail=0;for(auto name:{"Peter_Rig_Geo","Lois_Rig_Geo","Meg_Rig_Geo","Chris_Rig_Geo","Brian_Rig_Geo","Stewie_Rig_Geo"}){auto r=CharacterRig::Load(a,*a.front(),name,true);std::string status;auto path=(std::filesystem::path(argv[1])/(std::string(name)+".glb")).string();bool ok=CharacterRig::ExportGLB(r,path,status);std::cout<<name<<" bones="<<r.bones.size()<<" meshes="<<r.meshes.size()<<" skipped="<<r.skipped<<" "<<status<<std::endl;if(!ok)++fail;}return fail;}

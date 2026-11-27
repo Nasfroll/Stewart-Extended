@@ -16,6 +16,6 @@ namespace MapExporter {
 bool WriteGroupGLB(
     const std::string& outputPath,
     const std::map<std::string, std::vector<GeometryCommon::MeshData>>& groups,
-    std::string& statusOut);
+    std::string& statusOut, bool embedTextures=false);
 
 } // namespace MapExporter

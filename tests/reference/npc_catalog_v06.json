@@ -1,0 +1,2536 @@
+[
+  {
+    "name": "AcidSprayer_Rig_Geo",
+    "id": "0000004500000794",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "AdamW_NPC_Rig_Geo",
+    "id": "0000015600000298",
+    "archive": "Levels/CHXX.ho",
+    "bones": 60,
+    "parts": 22
+  },
+  {
+    "name": "AdamWest_Rig_Geo",
+    "id": "0000015600000267",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 52,
+    "parts": 8
+  },
+  {
+    "name": "AdamWestBoxers_Rig_Geo",
+    "id": "000002010000058f",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 52,
+    "parts": 8
+  },
+  {
+    "name": "AdamWestCine_Rig_Geo",
+    "id": "0000020100000077",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 52,
+    "parts": 5
+  },
+  {
+    "name": "AdamWestEvil_Rig_Geo",
+    "id": "00000201000009cd",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 52,
+    "parts": 8
+  },
+  {
+    "name": "AdamWestPajamas_Rig_Geo",
+    "id": "0000020100000598",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 52,
+    "parts": 8
+  },
+  {
+    "name": "AdamWestPirate_Rig_Geo",
+    "id": "0000014000001972",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 52,
+    "parts": 3
+  },
+  {
+    "name": "AdamWestSwat_Rig_Geo",
+    "id": "00000201000005aa",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 52,
+    "parts": 8
+  },
+  {
+    "name": "AdamWestTux_Rig_Geo",
+    "id": "00000201000005a1",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 52,
+    "parts": 8
+  },
+  {
+    "name": "AerosolCan_Lighter_Rig_Geo",
+    "id": "0000015600000185",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "Agent_Rig_Geo",
+    "id": "000002010000013a",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 24
+  },
+  {
+    "name": "AgentAK_Rig_Geo",
+    "id": "000002010000041d",
+    "archive": "Levels/CHC1.ho",
+    "bones": 25,
+    "parts": 24
+  },
+  {
+    "name": "AmishBertBot_Rig_Geo",
+    "id": "0000014000001b4f",
+    "archive": "Levels/AMXX.ho",
+    "bones": 60,
+    "parts": 18
+  },
+  {
+    "name": "AmishCrossbow_Rig_Geo",
+    "id": "00000140000017c7",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 26,
+    "parts": 12
+  },
+  {
+    "name": "AmishCrossbowGrow_Rig_Geo",
+    "id": "0000021100000344",
+    "archive": "Levels/AMXX.ho",
+    "bones": 26,
+    "parts": 1
+  },
+  {
+    "name": "AmishEzekiel_Rig_Geo",
+    "id": "00000201000005b7",
+    "archive": "Levels/AMXX.ho",
+    "bones": 43,
+    "parts": 4
+  },
+  {
+    "name": "AmishOldRock_Rig_Geo",
+    "id": "000002010000154b",
+    "archive": "Levels/AMXX.ho",
+    "bones": 27,
+    "parts": 6
+  },
+  {
+    "name": "AmishSlasher_Rig_Geo",
+    "id": "00000140000017c2",
+    "archive": "Levels/AMC3.ho",
+    "bones": 37,
+    "parts": 14
+  },
+  {
+    "name": "AntiTankGun_Rig_Geo",
+    "id": "000001400000141f",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Ape_Rig_Geo",
+    "id": "0000014000001226",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 35,
+    "parts": 7
+  },
+  {
+    "name": "ArmyMonkey_Rig_Geo",
+    "id": "0000015600000281",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 45,
+    "parts": 4
+  },
+  {
+    "name": "BarrelTNTGorilla_Rig_Geo",
+    "id": "0000015600000250",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "BarrelWoodGorilla_Rig_Geo",
+    "id": "00000140000012a9",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "BatSingle_Rig_Geo",
+    "id": "0000003100001994",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "BeerLauncher_Rig_Geo",
+    "id": "0000015600000222",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 5,
+    "parts": 3
+  },
+  {
+    "name": "BeerProjectile_Rig_Geo",
+    "id": "000001560000021a",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Bertram_Rig_Geo",
+    "id": "0000007200004ab2",
+    "archive": "Levels/BPXX.ho",
+    "bones": 34,
+    "parts": 4
+  },
+  {
+    "name": "BertramCyborg_Rig_Geo",
+    "id": "0000018b000003d2",
+    "archive": "Levels/AMIN.ho",
+    "bones": 47,
+    "parts": 11
+  },
+  {
+    "name": "BertramFodder_Rig_Geo",
+    "id": "0000018b000003f6",
+    "archive": "Levels/AMHD.ho",
+    "bones": 34,
+    "parts": 7
+  },
+  {
+    "name": "BertramMonitor_Rig_Geo",
+    "id": "0000018b000001ac",
+    "archive": "Levels/SSC1.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "BertramStrong_Rig_Geo",
+    "id": "0000018b0000043c",
+    "archive": "Levels/AMHD.ho",
+    "bones": 34,
+    "parts": 6
+  },
+  {
+    "name": "BigBot_Rig_Geo",
+    "id": "0000014000001390",
+    "archive": "Levels/AMIN.ho",
+    "bones": 37,
+    "parts": 12
+  },
+  {
+    "name": "BlasterRifle_Rig_Geo",
+    "id": "0000014000001760",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "BlowUpDollShield_Rig_Geo",
+    "id": "000001400000146d",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 8,
+    "parts": 1
+  },
+  {
+    "name": "Bow_Rig_Geo",
+    "id": "0000014000001c1c",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "BowieKnife_Geo_Geo",
+    "id": "0000015600000337",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Brian_Rig_Geo",
+    "id": "000001400000067a",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 3
+  },
+  {
+    "name": "BrianBeagle_Rig_Geo",
+    "id": "0000020100000216",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 2
+  },
+  {
+    "name": "BrianCine_Rig_Geo",
+    "id": "0000014000001d21",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 78,
+    "parts": 5
+  },
+  {
+    "name": "BrianCoked_Rig_Geo",
+    "id": "0000014000001dcb",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 4
+  },
+  {
+    "name": "BrianPink_Rig_Geo",
+    "id": "0000014000001ddd",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 3
+  },
+  {
+    "name": "BrianSwat_Rig_Geo",
+    "id": "000002010000021d",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 2
+  },
+  {
+    "name": "BrianTux_Rig_Geo",
+    "id": "0000014000001dd2",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 2
+  },
+  {
+    "name": "BrianTuxGold_Rig_Geo",
+    "id": "0000014000001dc0",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 70,
+    "parts": 3
+  },
+  {
+    "name": "Bruce_Rig_Geo",
+    "id": "0000014000001389",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 38,
+    "parts": 1
+  },
+  {
+    "name": "CandyCane_Rig_Geo",
+    "id": "000001400000176b",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "CarterPewterschmidt_Rig_Geo",
+    "id": "0000018b000000e0",
+    "archive": "Levels/CTC1.ho",
+    "bones": 47,
+    "parts": 1
+  },
+  {
+    "name": "CatArrow_Rig_Geo",
+    "id": "0000018b00000065",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 7,
+    "parts": 1
+  },
+  {
+    "name": "CatBall_Rig_Geo",
+    "id": "0000018b00000069",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 7,
+    "parts": 6
+  },
+  {
+    "name": "CatKnife_Rig_Geo",
+    "id": "00000201000009d5",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "CatLauncher_Rig_Geo",
+    "id": "0000018b0000000c",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 12,
+    "parts": 2
+  },
+  {
+    "name": "ChainGun_Rig_Geo",
+    "id": "0000015600000229",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "ChainSaw_Rig_Geo",
+    "id": "00000140000013f2",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 2
+  },
+  {
+    "name": "Chicken_Rig_Geo",
+    "id": "0000018b0000014c",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 30,
+    "parts": 2
+  },
+  {
+    "name": "ChickenCrowd_Rig_Geo",
+    "id": "0000018b000002e5",
+    "archive": "Levels/SSXX.ho",
+    "bones": 32,
+    "parts": 5
+  },
+  {
+    "name": "ChickenSpace_Rig_Geo",
+    "id": "0000018b000002b0",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 30,
+    "parts": 4
+  },
+  {
+    "name": "ChickenSpawnerFemale01_Rig_Geo",
+    "id": "0000018b00000293",
+    "archive": "Levels/SSC1.ho",
+    "bones": 14,
+    "parts": 8
+  },
+  {
+    "name": "ChickenSpawnerFemale02_Rig_Geo",
+    "id": "0000018b000002a3",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 14,
+    "parts": 10
+  },
+  {
+    "name": "ChickenSpawnerMale01_Rig_Geo",
+    "id": "0000018b0000027b",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 14,
+    "parts": 10
+  },
+  {
+    "name": "ChickenSpawnerMale03_Rig_Geo",
+    "id": "0000018b000001dd",
+    "archive": "Levels/SSC1.ho",
+    "bones": 14,
+    "parts": 10
+  },
+  {
+    "name": "ChineseBoy01_Rig_Geo",
+    "id": "0000014000001a9f",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 25,
+    "parts": 3
+  },
+  {
+    "name": "Chris_Rig_Geo",
+    "id": "0000014000001005",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 46,
+    "parts": 8
+  },
+  {
+    "name": "ChrisChristobel_Rig_Geo",
+    "id": "00000201000004c1",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 46,
+    "parts": 8
+  },
+  {
+    "name": "ChrisCine_Rig_Geo",
+    "id": "000002010000007f",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 46,
+    "parts": 5
+  },
+  {
+    "name": "ChrisGoth_Rig_Geo",
+    "id": "0000020100000468",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 46,
+    "parts": 8
+  },
+  {
+    "name": "ChrisSwat_Rig_Geo",
+    "id": "0000020100000472",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 46,
+    "parts": 8
+  },
+  {
+    "name": "ChrisTribal_Rig_Geo",
+    "id": "0000020100000480",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 46,
+    "parts": 10
+  },
+  {
+    "name": "ChrisTuxGold_Rig_Geo",
+    "id": "000002010000045b",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 46,
+    "parts": 8
+  },
+  {
+    "name": "CHXXDoor_Rig_Geo",
+    "id": "0000020100000292",
+    "archive": "Levels/CHXX.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "CitizenFemale01_Rig_Geo",
+    "id": "0000020100000132",
+    "archive": "Levels/AMC3.ho",
+    "bones": 25,
+    "parts": 1
+  },
+  {
+    "name": "CitizenMale01_Rig_Geo",
+    "id": "0000014000001c85",
+    "archive": "Levels/AMC3.ho",
+    "bones": 25,
+    "parts": 1
+  },
+  {
+    "name": "CitizenMalePortaPotty_Rig_Geo",
+    "id": "0000020100000e43",
+    "archive": "Levels/BPXX.ho",
+    "bones": 27,
+    "parts": 3
+  },
+  {
+    "name": "Cleaver_Rig_Geo",
+    "id": "000001400000124d",
+    "archive": "Levels/AMC3.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Cleveland_Rig_Geo",
+    "id": "000001400000120c",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 43,
+    "parts": 8
+  },
+  {
+    "name": "ClevelandCine_Rig_Geo",
+    "id": "0000020100000092",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 43,
+    "parts": 6
+  },
+  {
+    "name": "ClevelandDance_Rig_Geo",
+    "id": "00000201000004a3",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 43,
+    "parts": 8
+  },
+  {
+    "name": "ClevelandEighties_Rig_Geo",
+    "id": "00000201000004b7",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 43,
+    "parts": 8
+  },
+  {
+    "name": "ClevelandNaked_Rig_Geo",
+    "id": "0000014000001304",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 35,
+    "parts": 4
+  },
+  {
+    "name": "ClevelandSwat_Rig_Geo",
+    "id": "0000020100000499",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 43,
+    "parts": 8
+  },
+  {
+    "name": "ClevelandWild_Rig_Geo",
+    "id": "00000201000004ad",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 43,
+    "parts": 8
+  },
+  {
+    "name": "ConfettiLauncher_Rig_Geo",
+    "id": "0000014000001c0d",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Consuela_Rig_Geo",
+    "id": "0000015600000142",
+    "archive": "Levels/CTC1.ho",
+    "bones": 46,
+    "parts": 4
+  },
+  {
+    "name": "Cow_Rig_Geo",
+    "id": "000002010000129c",
+    "archive": "Levels/AMXX.ho",
+    "bones": 75,
+    "parts": 3
+  },
+  {
+    "name": "CrewMemberMale01_Rig_Geo",
+    "id": "0000014000001747",
+    "archive": "Levels/SSXX.ho",
+    "bones": 25,
+    "parts": 2
+  },
+  {
+    "name": "CrewMemberMale02_Rig_Geo",
+    "id": "0000014000001743",
+    "archive": "Levels/SSXX.ho",
+    "bones": 25,
+    "parts": 2
+  },
+  {
+    "name": "CrippleAutoChair02_Rig_Geo",
+    "id": "0000014000001daa",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 29,
+    "parts": 4
+  },
+  {
+    "name": "CrippleAutochair_Rig_Geo",
+    "id": "0000014000001660",
+    "archive": "Levels/AMHD.ho",
+    "bones": 29,
+    "parts": 4
+  },
+  {
+    "name": "CrippleCharger_Rig_Geo",
+    "id": "00000172000004a0",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 29,
+    "parts": 6
+  },
+  {
+    "name": "CrippleChargerGuard_Rig_Geo",
+    "id": "0000020100000881",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 29,
+    "parts": 1
+  },
+  {
+    "name": "CrippleCrutch_Rig_Geo",
+    "id": "0000014000001654",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 8
+  },
+  {
+    "name": "CrippleCrutchExec_Rig_Geo",
+    "id": "0000020100000d93",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 25,
+    "parts": 1
+  },
+  {
+    "name": "CrippleTron_Rig_Geo",
+    "id": "00000140000017b8",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 62,
+    "parts": 24
+  },
+  {
+    "name": "Death_Rig_Geo",
+    "id": "00000156000002dd",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 4
+  },
+  {
+    "name": "DeathBoxerRobe_Rig_Geo",
+    "id": "00000201000004e0",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 4
+  },
+  {
+    "name": "DeathNPC_Rig_Geo",
+    "id": "0000020100000e4f",
+    "archive": "Levels/MCXX.ho",
+    "bones": 62,
+    "parts": 4
+  },
+  {
+    "name": "DeathSwat_Rig_Geo",
+    "id": "00000201000004e7",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 4
+  },
+  {
+    "name": "dinghyBoat_Rig_Geo",
+    "id": "0000018b0000038a",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 14,
+    "parts": 1
+  },
+  {
+    "name": "Dynamite_Rig_Geo",
+    "id": "0000018b00000070",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "EggGrenade_Rig_Geo",
+    "id": "000001400000163d",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Elf01_Rig_Geo",
+    "id": "000001400000154b",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 12
+  },
+  {
+    "name": "ElfBomber01_Rig_Geo",
+    "id": "0000014000001621",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 28,
+    "parts": 4
+  },
+  {
+    "name": "ElfCut01_Rig_Geo",
+    "id": "0000020100000232",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 26,
+    "parts": 4
+  },
+  {
+    "name": "ElfCut02_Rig_Geo",
+    "id": "000002010000029d",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 26,
+    "parts": 1
+  },
+  {
+    "name": "ElfSlasher_Rig_Geo",
+    "id": "0000014000001619",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 36,
+    "parts": 9
+  },
+  {
+    "name": "EnergyDrink_Rig_Geo",
+    "id": "0000014000001631",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Enforcer_Rig_Geo",
+    "id": "00000140000018e9",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 5
+  },
+  {
+    "name": "EnforcerShotgun_Rig_Geo",
+    "id": "000002010000028d",
+    "archive": "Levels/CHC1.ho",
+    "bones": 25,
+    "parts": 5
+  },
+  {
+    "name": "Ernie_Rig_Geo",
+    "id": "00000072000048a6",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 54,
+    "parts": 10
+  },
+  {
+    "name": "Escalator_Rig_Geo",
+    "id": "0000017200000519",
+    "archive": "Levels/GCMP.ho",
+    "bones": 7,
+    "parts": 3
+  },
+  {
+    "name": "EvilMachete_Rig_Geo",
+    "id": "0000020100000ba0",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "EvilMonkey_Rig_Geo",
+    "id": "0000018b000001fc",
+    "archive": "Levels/CHXX.ho",
+    "bones": 59,
+    "parts": 3
+  },
+  {
+    "name": "EvilStewie_Rig_Geo",
+    "id": "0000014000001b04",
+    "archive": "Levels/CHXX.ho",
+    "bones": 47,
+    "parts": 5
+  },
+  {
+    "name": "EvilStewieTank_Rig_Geo",
+    "id": "0000014000001a7f",
+    "archive": "Levels/CHXX.ho",
+    "bones": 55,
+    "parts": 8
+  },
+  {
+    "name": "ExtObj_Cannon01_PIXX_Rig_Geo",
+    "id": "0000018b00000358",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "ExtObj_CannonLJP_PIXX_Rig_Geo",
+    "id": "0000014000001aa3",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "ExtObj_MineCart_AMXX_Rig_Geo",
+    "id": "00000201000004f3",
+    "archive": "Levels/AMXX.ho",
+    "bones": 8,
+    "parts": 5
+  },
+  {
+    "name": "ExtObj_ShipBowSpritBroken_PIXX_Rig_Geo",
+    "id": "0000018b00000425",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "ExtObj_ShipSeamusSails_PIXX_Rig_Geo",
+    "id": "0000020100000350",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 25,
+    "parts": 3
+  },
+  {
+    "name": "ExtObj_TP_FRXX_Rig_Geo",
+    "id": "00000201000003e7",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 10,
+    "parts": 1
+  },
+  {
+    "name": "ExtObj_WindChime_FRXX_Rig_Geo",
+    "id": "00000201000003d1",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 8,
+    "parts": 5
+  },
+  {
+    "name": "FGUY_MCXX_Crow_Rig_Geo",
+    "id": "0000021300000b44",
+    "archive": "Levels/MCXX.ho",
+    "bones": 17,
+    "parts": 1
+  },
+  {
+    "name": "FGUYCrow_Rig_Geo",
+    "id": "0000011000001ed9",
+    "archive": "Levels/AMC3.ho",
+    "bones": 17,
+    "parts": 1
+  },
+  {
+    "name": "FGUYPigeon_Rig_Geo",
+    "id": "00000201000000af",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 17,
+    "parts": 1
+  },
+  {
+    "name": "FGUYSeagull_Rig_Geo",
+    "id": "000000450000135b",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 17,
+    "parts": 1
+  },
+  {
+    "name": "FlailingManBox_Rig_Geo",
+    "id": "0000014000001641",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "FlameThrowerLeft_Rig_Geo",
+    "id": "0000018b0000009d",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "FlameThrowerRight_Rig_Geo",
+    "id": "0000018b000000a1",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "Foliage_Flower02_CTXX_Rig_Geo",
+    "id": "0000020100000064",
+    "archive": "Levels/CTC1.ho",
+    "bones": 4,
+    "parts": 1
+  },
+  {
+    "name": "Foliage_FlowerVineBush_CTXX_Rig_Geo",
+    "id": "0000020100000060",
+    "archive": "Levels/CTC1.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "Foliage_TreeMagic_AMXX_Rig_Geo",
+    "id": "000002010000037e",
+    "archive": "Levels/AMXX.ho",
+    "bones": 15,
+    "parts": 3
+  },
+  {
+    "name": "Forty_Rig_Geo",
+    "id": "00000140000013e7",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "FortyROTC_Rig_Geo",
+    "id": "0000007200004cce",
+    "archive": "Levels/FRC1.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "FratBoy01_Rig_Geo",
+    "id": "00000140000017cf",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 24
+  },
+  {
+    "name": "FratBoy02_Rig_Geo",
+    "id": "0000014000001b5c",
+    "archive": "Levels/FRC1.ho",
+    "bones": 25,
+    "parts": 15
+  },
+  {
+    "name": "FratBoy03_Rig_Geo",
+    "id": "00000201000000b5",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 25,
+    "parts": 15
+  },
+  {
+    "name": "FratBoy04_Rig_Geo",
+    "id": "00000201000003fb",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 30
+  },
+  {
+    "name": "FrostGun_Rig_Geo",
+    "id": "00000156000001c7",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Gag_Rig_Geo",
+    "id": "0000014000001b63",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_BalloonDorkyBruce_FRXX_Rig_Geo",
+    "id": "00000201000003c9",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonDorkyBunny_FRXX_Rig_Geo",
+    "id": "00000201000003c5",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonDorkyFlamingo_FRXX_Rig_Geo",
+    "id": "00000201000003c1",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 3
+  },
+  {
+    "name": "Gameplay_BalloonDorkyRainbow_FRXX_Rig_Geo",
+    "id": "00000201000003bd",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonDorkyUnicorn_FRXX_Rig_Geo",
+    "id": "00000201000003b9",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonGreen_FRXX_Rig_Geo",
+    "id": "0000014000001cea",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonOrange_FRXX_Rig_Geo",
+    "id": "0000014000001cf1",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonPurple_FRXX_Rig_Geo",
+    "id": "0000014000001cf5",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonRed_FRXX_Rig_Geo",
+    "id": "0000014000001cf9",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_BalloonYellow_FRXX_Rig_Geo",
+    "id": "0000014000001cfd",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_CTF_FlagDropped_COMN_Rig_Geo",
+    "id": "0000018b00000353",
+    "archive": "Levels/AMCF.ho",
+    "bones": 4,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_DM_Trampoline_COMN_Rig_Geo",
+    "id": "0000014000001d57",
+    "archive": "Levels/CTC1.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_DoorHospital_CTXX_Rig_Geo",
+    "id": "0000020100000055",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_EyeofAdamWest_Destroy_Rig_Geo",
+    "id": "0000018b000003d9",
+    "archive": "Levels/CHXX.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_EyeOfAdamWestSearch_Rig_Geo",
+    "id": "0000018b000003dd",
+    "archive": "Levels/AMXX.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_Float_FRXX_Rig_Geo",
+    "id": "00000201000007d8",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 1,
+    "parts": 80
+  },
+  {
+    "name": "Gameplay_Howitzer_CTXX_Rig_Geo",
+    "id": "0000014000001980",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 7,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_MegaKeg_FRXX_Rig_Geo",
+    "id": "000002010000062f",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_SantasChair_TFXX_Rig_Geo",
+    "id": "0000020100000bd3",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 1,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_Sprinkler_FRXX_Rig_Geo",
+    "id": "00000201000003dc",
+    "archive": "Levels/FRC1.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_TurretDual_SSXX_Dest_Rig_Geo",
+    "id": "0000018b000002f4",
+    "archive": "Levels/SSXX.ho",
+    "bones": 12,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_TurretDual_SSXX_Rig_Geo",
+    "id": "0000018b000002ef",
+    "archive": "Levels/SSXX.ho",
+    "bones": 12,
+    "parts": 14
+  },
+  {
+    "name": "Gameplay_TurretGatling_CHXX_DESTR_Rig_Geo",
+    "id": "0000014000001a6a",
+    "archive": "Levels/CHXX.ho",
+    "bones": 7,
+    "parts": 1
+  },
+  {
+    "name": "Gameplay_TurretGatling_CHXX_DMG1_Rig_Geo",
+    "id": "0000014000001a66",
+    "archive": "Levels/CHXX.ho",
+    "bones": 7,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_TurretGatling_CHXX_Rig_Geo",
+    "id": "0000018b0000039f",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 7,
+    "parts": 2
+  },
+  {
+    "name": "Gameplay_WatchtowerVillage_AMXX_DMG01_Rig_Geo",
+    "id": "0000020100000487",
+    "archive": "Levels/AMXX.ho",
+    "bones": 1,
+    "parts": 5
+  },
+  {
+    "name": "Gas_Rig_Geo",
+    "id": "0000014000001b78",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "GerbilLauncher_Rig_Geo",
+    "id": "0000014000001bb7",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 5,
+    "parts": 4
+  },
+  {
+    "name": "GlueGun_Rig_Geo",
+    "id": "0000014000001758",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "GolfClub_Rig_Geo",
+    "id": "00000045000007ca",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 3
+  },
+  {
+    "name": "Gourd_Rig_Geo",
+    "id": "0000014000001961",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 3
+  },
+  {
+    "name": "GraveStone_Rig_Geo",
+    "id": "0000014000001bc2",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "GreasedUpDeafGuy_Rig_Geo",
+    "id": "000001400000135b",
+    "archive": "Levels/AMCF.ho",
+    "bones": 39,
+    "parts": 4
+  },
+  {
+    "name": "GreasedUpDeafGuyCine_Rig_Geo",
+    "id": "000002010000009f",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 43,
+    "parts": 5
+  },
+  {
+    "name": "GreasedUpDeafGuyHead_Rig_Geo",
+    "id": "000001400000135f",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "GrenadeBeercan_Rig_Geo",
+    "id": "0000004500000818",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "GrenadeRifle_Rig_Geo",
+    "id": "0000018b00000094",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 6,
+    "parts": 2
+  },
+  {
+    "name": "Grog_Rig_Geo",
+    "id": "0000014000001808",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 3
+  },
+  {
+    "name": "GuitarElectric_Rig_Geo",
+    "id": "0000014000001246",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "GunPowderBarrel_Rig_Geo",
+    "id": "0000020100000451",
+    "archive": "Levels/AMXX.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "HandCrossbow_Rig_Geo",
+    "id": "0000014000001c02",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Helicopter_Rig_Geo",
+    "id": "0000014000001282",
+    "archive": "Levels/CTC1.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "HelicopterMCC1_Rig_Geo",
+    "id": "0000020100000bdf",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "HelicopterMCXX_Rig_Geo",
+    "id": "0000020100000bf5",
+    "archive": "Levels/MCC1.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "Herbert_Rig_Geo",
+    "id": "0000018000000008",
+    "archive": "Levels/BPXX.ho",
+    "bones": 60,
+    "parts": 3
+  },
+  {
+    "name": "HerbertAmish_Rig_Geo",
+    "id": "0000020100000c17",
+    "archive": "Levels/AMXX.ho",
+    "bones": 60,
+    "parts": 1
+  },
+  {
+    "name": "HerbertTSA_Rig_Geo",
+    "id": "0000014000001461",
+    "archive": "Levels/GCMP.ho",
+    "bones": 60,
+    "parts": 9
+  },
+  {
+    "name": "Horse_Rig_Geo",
+    "id": "0000014000001c9b",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 32,
+    "parts": 1
+  },
+  {
+    "name": "HowaType64_Rig_Geo",
+    "id": "000000450000069a",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 3
+  },
+  {
+    "name": "IntObj_Chains01_Havok_SSXX_IntObj_Chains01_SSXX",
+    "id": "0000018600000637",
+    "archive": "Levels/SSC1.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "IntObj_Chains02_Havok_SSXX_IntObj_Chains02_SSXX",
+    "id": "00000186000005a2",
+    "archive": "Levels/SSC1.ho",
+    "bones": 8,
+    "parts": 2
+  },
+  {
+    "name": "IntObj_Chains03_Havok_SSXX_IntObj_Chains03_Havok_SSXX",
+    "id": "0000018600000645",
+    "archive": "Levels/SSXX.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "IntObj_Escalator01_GCXX_Rig_Geo",
+    "id": "0000014000001d6b",
+    "archive": "Levels/GCMP.ho",
+    "bones": 6,
+    "parts": 3
+  },
+  {
+    "name": "IntObj_LinePole01_GCXX_Rig_Geo",
+    "id": "0000014000001d3e",
+    "archive": "Levels/GCMP.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "IpecacBottle_Rig_Geo",
+    "id": "0000014000001639",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "IronLeft_Rig_Geo",
+    "id": "0000014000001bce",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "IronRight_Rig_Geo",
+    "id": "0000014000001bca",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Joe_NPC_Rig_Geo",
+    "id": "00000140000012a2",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 29,
+    "parts": 6
+  },
+  {
+    "name": "Joe_Rig_Geo",
+    "id": "0000014000001268",
+    "archive": "Levels/GCMP.ho",
+    "bones": 29,
+    "parts": 6
+  },
+  {
+    "name": "JoeRadio_Rig_Geo",
+    "id": "0000020100000e5b",
+    "archive": "Levels/BPXX.ho",
+    "bones": 29,
+    "parts": 6
+  },
+  {
+    "name": "KnittingNeedleLauncher_Rig_Geo",
+    "id": "0000014000001c36",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "L_BrianBoots_Rig_Geo",
+    "id": "0000014000001681",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 5,
+    "parts": 2
+  },
+  {
+    "name": "L_StewieBoots_Rig_Geo",
+    "id": "000001400000168b",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "LandMine_Rig_Geo",
+    "id": "0000014000001b9c",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "LaserPistol_Rig_Geo",
+    "id": "00000045000007b1",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "LaserRifleBrian_Rig_Geo",
+    "id": "0000020100000919",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "LightningGun_Rig_Geo",
+    "id": "0000014000000fa8",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 6,
+    "parts": 1
+  },
+  {
+    "name": "LimoMcCheese_Rig_Geo",
+    "id": "00000201000003ef",
+    "archive": "Levels/MCXX.ho",
+    "bones": 11,
+    "parts": 2
+  },
+  {
+    "name": "Lisa_Rig_Geo",
+    "id": "00000201000005b0",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 27,
+    "parts": 1
+  },
+  {
+    "name": "LittleFnGun_Rig_Geo",
+    "id": "00000045000007c3",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "LivingRoom_Rig_Geo",
+    "id": "0000014000001829",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 38,
+    "parts": 6
+  },
+  {
+    "name": "Lois_Rig_Geo",
+    "id": "000001560000000c",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 49,
+    "parts": 8
+  },
+  {
+    "name": "LoisCine_Rig_Geo",
+    "id": "000002010000009a",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 49,
+    "parts": 5
+  },
+  {
+    "name": "LoisMermaid_Rig_Geo",
+    "id": "00000201000015ea",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 48,
+    "parts": 5
+  },
+  {
+    "name": "LoisRambo_Rig_Geo",
+    "id": "000002010000027f",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 49,
+    "parts": 8
+  },
+  {
+    "name": "LoisSchoolGirl_Rig_Geo",
+    "id": "0000020100000257",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 49,
+    "parts": 8
+  },
+  {
+    "name": "LoisSwat_Rig_Geo",
+    "id": "0000020100000261",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 49,
+    "parts": 8
+  },
+  {
+    "name": "LoisTuxGold_Rig_Geo",
+    "id": "0000020100000275",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 49,
+    "parts": 8
+  },
+  {
+    "name": "LoisUnderwear_Rig_Geo",
+    "id": "000002010000026b",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 49,
+    "parts": 8
+  },
+  {
+    "name": "LongJohnPeter_Rig_Geo",
+    "id": "0000014000001817",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 58,
+    "parts": 8
+  },
+  {
+    "name": "Lummox_Rig_Geo",
+    "id": "00000140000017e6",
+    "archive": "Levels/FRC1.ho",
+    "bones": 37,
+    "parts": 7
+  },
+  {
+    "name": "Mac10Left_Rig_Geo",
+    "id": "0000014000001414",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "Mac10Right_Rig_Geo",
+    "id": "0000014000001418",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "MackCheese_Rig_Geo",
+    "id": "00000201000001fa",
+    "archive": "Levels/MCXX.ho",
+    "bones": 46,
+    "parts": 4
+  },
+  {
+    "name": "MagmaGunStewie_Rig_Geo",
+    "id": "000002010000091e",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Meg_Rig_Geo",
+    "id": "0000018b0000005e",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 19
+  },
+  {
+    "name": "MegCine_Rig_Geo",
+    "id": "0000020100000089",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 60,
+    "parts": 5
+  },
+  {
+    "name": "MegPajamas_Rig_Geo",
+    "id": "00000201000002b4",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 18
+  },
+  {
+    "name": "MegPostPrison_Rig_Geo",
+    "id": "00000201000002bf",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 19
+  },
+  {
+    "name": "MegSeaMonster_Rig_Geo",
+    "id": "0000020100000e69",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 52,
+    "parts": 4
+  },
+  {
+    "name": "MegSexyCat_Rig_Geo",
+    "id": "00000201000002cc",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 18
+  },
+  {
+    "name": "MegSpawner_Rig_Geo",
+    "id": "0000020100000e86",
+    "archive": "Levels/SSXX.ho",
+    "bones": 14,
+    "parts": 7
+  },
+  {
+    "name": "MegStump_Rig_Geo",
+    "id": "0000020100000e98",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 38,
+    "parts": 4
+  },
+  {
+    "name": "MegSwat_Rig_Geo",
+    "id": "00000201000002a8",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 18
+  },
+  {
+    "name": "MegTuxGold_Rig_Geo",
+    "id": "00000201000002d6",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 60,
+    "parts": 18
+  },
+  {
+    "name": "Molotov_Rig_Geo",
+    "id": "0000001b00000f82",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "MortGoldman_Rig_Geo",
+    "id": "0000014000001481",
+    "archive": "Levels/CTC1.ho",
+    "bones": 57,
+    "parts": 2
+  },
+  {
+    "name": "MortGoldmanNPC_Rig_Geo",
+    "id": "0000020100000e71",
+    "archive": "Levels/BPXX.ho",
+    "bones": 57,
+    "parts": 2
+  },
+  {
+    "name": "MortGoldmanPirate_Rig_Geo",
+    "id": "00000140000019a3",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 57,
+    "parts": 2
+  },
+  {
+    "name": "MrsMackCheese_Rig_Geo",
+    "id": "0000020100000201",
+    "archive": "Levels/MCXX.ho",
+    "bones": 47,
+    "parts": 1
+  },
+  {
+    "name": "Nag_Rig_Geo",
+    "id": "000001400000134a",
+    "archive": "Levels/SSXX.ho",
+    "bones": 18,
+    "parts": 6
+  },
+  {
+    "name": "Nailgun_Rig_Geo",
+    "id": "0000015600000169",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Nerd01_Rig_Geo",
+    "id": "00000140000017d7",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 30,
+    "parts": 19
+  },
+  {
+    "name": "NukeMissle_Rig_Geo",
+    "id": "0000020100000bdb",
+    "archive": "Levels/CHXX.ho",
+    "bones": 61,
+    "parts": 5
+  },
+  {
+    "name": "PaintballRifle_Rig_Geo",
+    "id": "0000014000001c3d",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "Perfume_Rig_Geo",
+    "id": "0000014000001b87",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Peter_Rig_Geo",
+    "id": "0000003100001872",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 58,
+    "parts": 7
+  },
+  {
+    "name": "PeterAmish_Rig_Geo",
+    "id": "0000020100000c1f",
+    "archive": "Levels/AMXX.ho",
+    "bones": 60,
+    "parts": 3
+  },
+  {
+    "name": "PeterCine_Rig_Geo",
+    "id": "0000020100000799",
+    "archive": "Levels/MCC1.ho",
+    "bones": 58,
+    "parts": 3
+  },
+  {
+    "name": "PeterDaisyDuke_Rig_Geo",
+    "id": "00000201000002e4",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 58,
+    "parts": 6
+  },
+  {
+    "name": "PeterHelmet_Rig_Geo",
+    "id": "0000020100000d80",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 59,
+    "parts": 5
+  },
+  {
+    "name": "PeterLJP_Rig_Geo",
+    "id": "000002010000022d",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 58,
+    "parts": 5
+  },
+  {
+    "name": "PeterNaked_Rig_Geo",
+    "id": "0000020100000bef",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 61,
+    "parts": 6
+  },
+  {
+    "name": "PeterNest_Rig_Geo",
+    "id": "0000018b000002ba",
+    "archive": "Levels/SSXX.ho",
+    "bones": 64,
+    "parts": 4
+  },
+  {
+    "name": "PeterSSXX_Rig_Geo",
+    "id": "0000020100000d8c",
+    "archive": "Levels/SSXX.ho",
+    "bones": 58,
+    "parts": 5
+  },
+  {
+    "name": "PeterStache_Rig_Geo",
+    "id": "00000201000002f8",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 58,
+    "parts": 5
+  },
+  {
+    "name": "PeterSwat_Rig_Geo",
+    "id": "00000201000002ee",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 58,
+    "parts": 5
+  },
+  {
+    "name": "PeterTuxGold_Rig_Geo",
+    "id": "0000020100000302",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 58,
+    "parts": 5
+  },
+  {
+    "name": "PipeBomb_Rig_Geo",
+    "id": "0000018b0000007e",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "PirateAttackShip_Rig_Geo",
+    "id": "0000018b000001d5",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 63,
+    "parts": 36
+  },
+  {
+    "name": "PirateAttackShipStarboard_Rig_Geo",
+    "id": "0000018b00000370",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 63,
+    "parts": 36
+  },
+  {
+    "name": "PirateLJPShip_Rig_Geo",
+    "id": "0000018b00000392",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 69,
+    "parts": 6
+  },
+  {
+    "name": "PistolBrians_Rig_Geo",
+    "id": "0000001b00001482",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "PistolLeft_Rig_Geo",
+    "id": "00000140000013e0",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "PistolMegs_Rig_Geo",
+    "id": "0000018b00000082",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "PistolRight_Rig_Geo",
+    "id": "00000140000013dc",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "PistolSilencerBrians_Rig_Geo",
+    "id": "00000201000004ee",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "PIXX_ShipSeamusSails_Rig_Geo",
+    "id": "0000018b000003be",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 110,
+    "parts": 5
+  },
+  {
+    "name": "PlasmaLauncher_Clip_Rig_Geo",
+    "id": "0000018b0000008d",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "PlasmaLauncher_Rig_Geo",
+    "id": "00000045000007d1",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 4
+  },
+  {
+    "name": "PomPomLeft_Rig_Geo",
+    "id": "0000014000001bef",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "PomPomRight_Rig_Geo",
+    "id": "0000014000001bf3",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "PoopFreeze_Rig_Geo",
+    "id": "000001400000126f",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "PornoMag_Rig_Geo",
+    "id": "00000156000001aa",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "PowerDrillGun_Rig_Geo",
+    "id": "0000014000001c20",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 5,
+    "parts": 1
+  },
+  {
+    "name": "PulseRifle_Rig_Geo",
+    "id": "0000014000001276",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "PunchJar_Rig_Geo",
+    "id": "000001400000162d",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "Quagmire_Rig_Geo",
+    "id": "000001560000018d",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 65,
+    "parts": 5
+  },
+  {
+    "name": "QuagmireBaby_Rig_Geo",
+    "id": "00000201000004c9",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 65,
+    "parts": 5
+  },
+  {
+    "name": "QuagmireNPC_Rig_Geo",
+    "id": "0000020100000e7b",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 72,
+    "parts": 4
+  },
+  {
+    "name": "QuagmirePilot_Rig_Geo",
+    "id": "000001400000145a",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 65,
+    "parts": 5
+  },
+  {
+    "name": "QuagmirePirate_Rig_Geo",
+    "id": "000001400000198c",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 65,
+    "parts": 4
+  },
+  {
+    "name": "QuagmireSwat_Rig_Geo",
+    "id": "00000201000004d1",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 65,
+    "parts": 5
+  },
+  {
+    "name": "QuagmireWildnCrazy_Rig_Geo",
+    "id": "00000201000004d9",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 65,
+    "parts": 6
+  },
+  {
+    "name": "QueenChicken_Rig_Geo",
+    "id": "000001400000167c",
+    "archive": "Levels/SSXX.ho",
+    "bones": 60,
+    "parts": 4
+  },
+  {
+    "name": "R_BrianBoots_Rig_Geo",
+    "id": "0000014000001686",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 5,
+    "parts": 2
+  },
+  {
+    "name": "R_StewieBoots_Rig_Geo",
+    "id": "0000014000001690",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "Railgun_Rig_Geo",
+    "id": "0000014000000fdc",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "ReinDeer_Rig_Geo",
+    "id": "0000014000001778",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 26,
+    "parts": 4
+  },
+  {
+    "name": "RevolverLeft_Rig_Geo",
+    "id": "00000156000002aa",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "RevolverRight_Rig_Geo",
+    "id": "00000156000002ae",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "RobotChicken_Rig_Geo",
+    "id": "0000018b000001bb",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 46,
+    "parts": 14
+  },
+  {
+    "name": "RocketBlaster_Rig_Geo",
+    "id": "00000211000000ef",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "RocketLauncherCleveland_Rig_Geo",
+    "id": "0000014000001c57",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "RocketLauncherSingle_Rig_Geo",
+    "id": "00000140000006d3",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "RooPheeGun_Rig_Geo",
+    "id": "00000201000007c4",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 5,
+    "parts": 3
+  },
+  {
+    "name": "RPG_Rig_Geo",
+    "id": "0000014000001507",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "SaladShooter_Rig_Geo",
+    "id": "0000014000001c44",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "SantaCine_Rig_Geo",
+    "id": "0000020100000773",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 46,
+    "parts": 4
+  },
+  {
+    "name": "SatchelCharge_Rig_Geo",
+    "id": "0000014000000f7e",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SawBladeThrower_Rig_Geo",
+    "id": "0000014000001bf7",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 4,
+    "parts": 3
+  },
+  {
+    "name": "ScatterGun_Rig_Geo",
+    "id": "0000014000001bd2",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 1
+  },
+  {
+    "name": "SchoolBusShort_Rig_Geo",
+    "id": "0000014000001774",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 7,
+    "parts": 3
+  },
+  {
+    "name": "SchoolBusShortRamp_Rig_Geo",
+    "id": "00000201000000a8",
+    "archive": "Levels/Level_CTXX/CTXX.ho",
+    "bones": 10,
+    "parts": 3
+  },
+  {
+    "name": "Seamus_Rig_Geo",
+    "id": "0000015600000322",
+    "archive": "Levels/GCMP.ho",
+    "bones": 24,
+    "parts": 2
+  },
+  {
+    "name": "SeamusSemaphore_Rig_Geo",
+    "id": "0000020100000e8e",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 26,
+    "parts": 2
+  },
+  {
+    "name": "SeekerMine_Stewie_Rig_Geo",
+    "id": "00000156000001a3",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 6,
+    "parts": 1
+  },
+  {
+    "name": "SeekerMine_StewieNPC_Rig_Geo",
+    "id": "0000014000001218",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 7,
+    "parts": 2
+  },
+  {
+    "name": "SeekerMineSanta_Rig_Geo",
+    "id": "0000014000001993",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 7,
+    "parts": 1
+  },
+  {
+    "name": "SeekerTurretSanta_Rig_Geo",
+    "id": "000001400000199a",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 6,
+    "parts": 1
+  },
+  {
+    "name": "SentryTurret_Stewie_Rig_Geo",
+    "id": "0000004500000692",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 6,
+    "parts": 1
+  },
+  {
+    "name": "ShotgunAuto_Rig_Geo",
+    "id": "0000015600000260",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Skallywag01_Rig_Geo",
+    "id": "000001400000179a",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 14
+  },
+  {
+    "name": "Skallywag02_Rig_Geo",
+    "id": "00000140000017a5",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 14
+  },
+  {
+    "name": "Skallywag03_Rig_Geo",
+    "id": "00000140000017ac",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 25,
+    "parts": 12
+  },
+  {
+    "name": "SkullProjectile_Rig_Geo",
+    "id": "0000014000001b7c",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 2,
+    "parts": 1
+  },
+  {
+    "name": "SlasherBlackBread_Rig_Geo",
+    "id": "00000140000017ec",
+    "archive": "Levels/AMIN.ho",
+    "bones": 37,
+    "parts": 7
+  },
+  {
+    "name": "Sleigh_Rig_Geo",
+    "id": "0000014000001795",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 31,
+    "parts": 2
+  },
+  {
+    "name": "SleighReinDeer_Rig_Geo",
+    "id": "0000014000001793",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 29,
+    "parts": 2
+  },
+  {
+    "name": "SleighSanta_Rig_Geo",
+    "id": "0000014000001784",
+    "archive": "Levels/Level_TFXX/TFXX.ho",
+    "bones": 46,
+    "parts": 4
+  },
+  {
+    "name": "SlingShot_Rig_Geo",
+    "id": "0000014000001bd6",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "SniperRifle_Rig_Geo",
+    "id": "0000001b00000f03",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "SororityGirl01_Rig_Geo",
+    "id": "00000140000017cb",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 27,
+    "parts": 10
+  },
+  {
+    "name": "SororityGirlCine0101_Rig_Geo",
+    "id": "00000201000006f6",
+    "archive": "Levels/Level_FRXX/FRXX.ho",
+    "bones": 27,
+    "parts": 5
+  },
+  {
+    "name": "SpaceMask_AdamW_Rig_Geo",
+    "id": "00000140000014a3",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Brian_Rig_Geo",
+    "id": "000001400000149f",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Chris_Rig_Geo",
+    "id": "00000140000014a7",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Cleveland_Rig_Geo",
+    "id": "00000140000014ab",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Lois_Rig_Geo",
+    "id": "00000140000014af",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Meg_Rig_Geo",
+    "id": "00000140000014b3",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Peter_Rig_Geo",
+    "id": "00000140000014b7",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Quagmire_Rig_Geo",
+    "id": "00000140000014bb",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpaceMask_Stewie_Rig_Geo",
+    "id": "00000140000014bf",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SpiceRack_Rig_Geo",
+    "id": "0000014000001b71",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 4,
+    "parts": 3
+  },
+  {
+    "name": "Spoon_Rig_Geo",
+    "id": "0000014000001965",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SteeringWheel_Rig_Geo",
+    "id": "0000014000001977",
+    "archive": "Levels/Level_PIXX/PIXX.ho",
+    "bones": 2,
+    "parts": 2
+  },
+  {
+    "name": "Stewie_Rig_Geo",
+    "id": "000000b00000230a",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 10
+  },
+  {
+    "name": "StewieAssassin_Rig_Geo",
+    "id": "000002010000002b",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 9
+  },
+  {
+    "name": "StewieCine_Rig_Geo",
+    "id": "0000014000001d29",
+    "archive": "Global_Scenes/MNUS.ho",
+    "bones": 47,
+    "parts": 5
+  },
+  {
+    "name": "StewieDiaper_Rig_Geo",
+    "id": "0000021100000165",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 10
+  },
+  {
+    "name": "StewieEvil_Rig_Geo",
+    "id": "00000201000009af",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 11
+  },
+  {
+    "name": "StewieSexyPartySuit_Rig_Geo",
+    "id": "000002010000003f",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 9
+  },
+  {
+    "name": "StewieSwat_Rig_Geo",
+    "id": "0000020100000227",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 8
+  },
+  {
+    "name": "StewieTux_Rig_Geo",
+    "id": "0000020100000035",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 9
+  },
+  {
+    "name": "StewieTuxGold_Rig_Geo",
+    "id": "0000020100000049",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 47,
+    "parts": 9
+  },
+  {
+    "name": "SubMachineGun_Rig_Geo",
+    "id": "00000031000018c1",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "Sword_Rig_Sword",
+    "id": "00000140000017f6",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "SyringeGun_Rig_Geo",
+    "id": "000001560000019c",
+    "archive": "Global_Scenes/Players/PLYN.ho",
+    "bones": 3,
+    "parts": 2
+  },
+  {
+    "name": "TomTucker_Rig_Geo",
+    "id": "000001400000132d",
+    "archive": "Levels/CTC1.ho",
+    "bones": 33,
+    "parts": 1
+  },
+  {
+    "name": "TrashCanLid_Rig_Geo",
+    "id": "0000014000001258",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "TreeSeedCine_Rig_Geo",
+    "id": "000002010000088c",
+    "archive": "Levels/AMXX.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "TRex_Rig_Geo",
+    "id": "0000018b00000407",
+    "archive": "Levels/BPXX.ho",
+    "bones": 89,
+    "parts": 38
+  },
+  {
+    "name": "TubeMan_Rig_Geo",
+    "id": "0000018b000001a4",
+    "archive": "Global_Scenes/BULK.ho",
+    "bones": 19,
+    "parts": 1
+  },
+  {
+    "name": "Urn_Rig_Geo",
+    "id": "0000014000001b08",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "VanMilitary_Rig_Geo",
+    "id": "0000020100000236",
+    "archive": "Levels/CHXX.ho",
+    "bones": 7,
+    "parts": 5
+  },
+  {
+    "name": "Vehicle_TankNuke_COMN_Rig_Geo",
+    "id": "0000020100000841",
+    "archive": "Levels/CHXX.ho",
+    "bones": 80,
+    "parts": 7
+  },
+  {
+    "name": "Vehicle_TruckAlphaBeta_COMN_Rig_Geo",
+    "id": "0000020100000651",
+    "archive": "Levels/FRC1.ho",
+    "bones": 4,
+    "parts": 2
+  },
+  {
+    "name": "VoodooDoll_Rig_Geo",
+    "id": "00000140000017fd",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 6,
+    "parts": 1
+  },
+  {
+    "name": "VoodooDollNPC_Rig_Geo",
+    "id": "0000014000001c93",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 7,
+    "parts": 1
+  },
+  {
+    "name": "VoodooDollWest_Rig_Geo",
+    "id": "0000020100000866",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 6,
+    "parts": 1
+  },
+  {
+    "name": "Vortex_Rig_Geo",
+    "id": "00000201000007b1",
+    "archive": "Levels/AMXX.ho",
+    "bones": 1,
+    "parts": 1
+  },
+  {
+    "name": "WhiskeyBottle_Rig_Geo",
+    "id": "0000001b00000f7b",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 1,
+    "parts": 3
+  },
+  {
+    "name": "WinchesterRifle_Rig_Geo",
+    "id": "0000015600000288",
+    "archive": "Global_Scenes/Players/PLYS.ho",
+    "bones": 3,
+    "parts": 2
+  }
+]

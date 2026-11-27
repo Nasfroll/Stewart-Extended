@@ -24,6 +24,7 @@ struct GpuMesh {
     uint32_t textureId = 0;
     uint32_t indexCount = 0;
     bool hasValidTexture = false;
+    bool characterMaterial = false;
     glm::vec3 tint = {1.0f, 1.0f, 1.0f};
     std::string name;
     bool isSupported = true;
@@ -46,10 +47,14 @@ class MapViewer {
 public:
     MapViewer();
     ~MapViewer();
+    void Release();
 
     void LoadMeshes(const std::map<std::string, std::vector<GeometryCommon::MeshData>>& groups);
+    bool UpdateSkinned(const std::string& group, const std::vector<GeometryCommon::MeshData>& meshes, const std::vector<glm::mat4>& skin,int mouthFrame=0,int lidFrame=0,float gazeX=0,float gazeY=0);
     void Render(int width, int height, const std::map<std::string, bool>& groupVisibility, const std::map<std::string, bool>& meshVisibility = {});
     void HandleInput(float deltaTime);
+    void Fit(const std::map<std::string, std::vector<GeometryCommon::MeshData>>& groups, const std::map<std::string, bool>& visibility, float aspect);
+    void HandleOrbit(bool hovered, float deltaTime);
 
     bool showShadows = false;
     bool showOnlyTextured = false;

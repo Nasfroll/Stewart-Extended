@@ -1,0 +1,11 @@
+{
+  "models": 115,
+  "original_clips": 4952,
+  "adapted_clips": 51,
+  "tracks": 695196,
+  "mesh_parts": 803,
+  "joints": 4871,
+  "original_models_preserved": 115,
+  "errors": [],
+  "godot_runtime_tested": false
+}

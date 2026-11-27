@@ -1,0 +1,6 @@
+Lois_Rig_Geo pupil parts 2 OK
+Meg_Rig_Geo pupil parts 2 OK
+Chris_Rig_Geo pupil parts 2 OK
+Stewie_Rig_Geo pupil parts 2 OK
+Brian_Rig_Geo face bones 18 OK
+Peter_Rig_Geo face bones 10 OK
